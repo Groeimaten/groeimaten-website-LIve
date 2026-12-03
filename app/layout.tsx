@@ -8,6 +8,7 @@ import Footer from "@/components/Footer"
 import ScrollRevealInit from "@/components/ScrollRevealInit"
 import { GoogleAnalytics } from "@next/third-parties/google"
 import AnalyticsEvents from "@/components/AnalyticsEvents"
+import { organizationSchema } from "@/lib/entity"
 
 const playfair = localFont({
   src: [
@@ -83,38 +84,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="dns-prefetch" href="https://link.growzy.io" />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "ProfessionalService",
-              name: "Groeimaten",
-              url: "https://groeimaten.com",
-              description:
-                "Groeimaten is een digital marketing bureau gespecialiseerd in keuken- en sanitairbedrijven. Wij helpen keukenstudio's, badkamerbedrijven en bouwbedrijven groeien via Meta Ads, Google Ads, SEO en website development.",
-              foundingDate: "2023",
-              founder: [
-                { "@type": "Person", name: "Jelle Westerbroek" },
-                { "@type": "Person", name: "Thomas Ghobadi" },
-              ],
-              areaServed: { "@type": "Country", name: "Nederland" },
-              knowsAbout: [
-                "SEO",
-                "Google Ads",
-                "Meta Ads",
-                "Website development",
-                "Lead generatie",
-                "Keukenmarketing",
-                "Sanitairmarketing",
-                "Bouwsector marketing",
-              ],
-              contactPoint: {
-                "@type": "ContactPoint",
-                contactType: "customer service",
-                url: "https://groeimaten.com/contact",
-              },
-              sameAs: ["https://groeimaten.com"],
-            }),
-          }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
       </head>
       <body>

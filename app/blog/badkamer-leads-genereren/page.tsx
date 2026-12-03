@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import AuthorBlock from "@/components/AuthorBlock"
 
 export const metadata: Metadata = {
   title: "Badkamer leads genereren: de aanpak die ook kwalitatieve aanvragen oplevert",
@@ -43,8 +44,8 @@ const articleSchema = {
   headline: "Badkamer leads genereren: de aanpak die ook kwalitatieve aanvragen oplevert",
   description:
     "Hoe zorg je als badkamerbedrijf voor een constante stroom aanvragen van klanten met een serieus renovatieplan?",
-  author: { "@type": "Person", name: "Thomas Ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
-  publisher: { "@type": "Organization", name: "Groeimaten", url: "https://groeimaten.com" },
+  author: { "@type": "Person", "@id": "https://groeimaten.com/over-ons/thomas-ghobadi#person", name: "Thomas Ghobadi", url: "https://groeimaten.com/over-ons/thomas-ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
+  publisher: { "@type": "Organization", "@id": "https://groeimaten.com/#organization", name: "Groeimaten", url: "https://groeimaten.com" },
   datePublished: "2026-07-06",
   url: "https://groeimaten.com/blog/badkamer-leads-genereren",
 }
@@ -230,6 +231,7 @@ export default function BlogBadkamerLeadsGenerenPage() {
                 Plan een gratis gesprek {arrowIcon}
               </Link>
             </div>
+            <AuthorBlock authors={["thomas"]} />
           </article>
         </div>
       </section>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import AuthorBlock from "@/components/AuthorBlock"
 
 export const metadata: Metadata = {
   title: "Google Ads voor je badkamerbedrijf: zo wordt elk euro goed besteed",
@@ -43,8 +44,8 @@ const articleSchema = {
   headline: "Google Ads voor je badkamerbedrijf: zo wordt elk euro goed besteed",
   description:
     "Google Ads is voor een badkamerbedrijf een van de meest directe manieren om koopklare klanten te bereiken.",
-  author: { "@type": "Person", name: "Thomas Ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
-  publisher: { "@type": "Organization", name: "Groeimaten", url: "https://groeimaten.com" },
+  author: { "@type": "Person", "@id": "https://groeimaten.com/over-ons/thomas-ghobadi#person", name: "Thomas Ghobadi", url: "https://groeimaten.com/over-ons/thomas-ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
+  publisher: { "@type": "Organization", "@id": "https://groeimaten.com/#organization", name: "Groeimaten", url: "https://groeimaten.com" },
   datePublished: "2026-06-16",
   dateModified: "2026-11-06",
   url: "https://groeimaten.com/blog/google-ads-badkamerbedrijf",
@@ -450,6 +451,7 @@ export default function BlogGoogleAdsBadkamerbedrijfPage() {
                 Plan een gratis gesprek {arrowIcon}
               </Link>
             </div>
+            <AuthorBlock authors={["thomas"]} />
           </article>
         </div>
       </section>

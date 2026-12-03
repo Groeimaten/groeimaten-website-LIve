@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import AuthorBlock from "@/components/AuthorBlock"
 
 export const metadata: Metadata = {
   title: "Leadgeneratie in de keukenbranche: waarom standaard marketing hier niet werkt",
@@ -38,8 +39,8 @@ const articleSchema = {
   headline: "Leadgeneratie in de keukenbranche: waarom standaard marketing hier niet werkt",
   description:
     "Hoe genereer je de juiste leads in de keukenbranche en waarom is een sectorspecifieke aanpak noodzakelijk?",
-  author: { "@type": "Person", name: "Thomas Ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
-  publisher: { "@type": "Organization", name: "Groeimaten", url: "https://groeimaten.com" },
+  author: { "@type": "Person", "@id": "https://groeimaten.com/over-ons/thomas-ghobadi#person", name: "Thomas Ghobadi", url: "https://groeimaten.com/over-ons/thomas-ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
+  publisher: { "@type": "Organization", "@id": "https://groeimaten.com/#organization", name: "Groeimaten", url: "https://groeimaten.com" },
   datePublished: "2026-06-22",
   url: "https://groeimaten.com/blog/leadgeneratie-keukenbranche",
 }
@@ -188,6 +189,7 @@ export default function BlogLeadgeneratieKeukenbranchePage() {
                 Plan een gratis gesprek {arrowIcon}
               </Link>
             </div>
+            <AuthorBlock authors={["thomas"]} />
           </article>
         </div>
       </section>

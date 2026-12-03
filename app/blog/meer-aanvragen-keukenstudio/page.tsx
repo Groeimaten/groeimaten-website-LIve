@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import ScrollReveal from "@/components/ScrollReveal"
+import AuthorBlock from "@/components/AuthorBlock"
 
 export const metadata: Metadata = {
   title: "Meer aanvragen voor je keukenstudio: drie plekken waar je winst pakt",
@@ -44,8 +45,8 @@ const articleSchema = {
   headline: "Meer aanvragen voor je keukenstudio: drie plekken waar je winst pakt",
   description:
     "Waar keukenstudio's de meeste winst pakken als het gaat om meer aanvragen en showroomafspraken.",
-  author: { "@type": "Person", name: "Thomas Ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
-  publisher: { "@type": "Organization", name: "Groeimaten", url: "https://groeimaten.com" },
+  author: { "@type": "Person", "@id": "https://groeimaten.com/over-ons/thomas-ghobadi#person", name: "Thomas Ghobadi", url: "https://groeimaten.com/over-ons/thomas-ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
+  publisher: { "@type": "Organization", "@id": "https://groeimaten.com/#organization", name: "Groeimaten", url: "https://groeimaten.com" },
   datePublished: "2026-08-10",
   url: "https://groeimaten.com/blog/meer-aanvragen-keukenstudio",
 }
@@ -164,6 +165,7 @@ export default function BlogMeerAanvragenKeukenstudioPage() {
               </div>
             </ScrollReveal>
 
+            <AuthorBlock authors={["thomas"]} />
           </div>
         </div>
       </section>

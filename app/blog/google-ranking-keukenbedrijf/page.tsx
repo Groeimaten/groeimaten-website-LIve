@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import AuthorBlock from "@/components/AuthorBlock"
 
 export const metadata: Metadata = {
   title: "Google ranking keukenbedrijf verbeteren: de aanpak die structureel werkt",
@@ -43,8 +44,8 @@ const articleSchema = {
   headline: "Google ranking keukenbedrijf verbeteren: de aanpak die structureel werkt",
   description:
     "Welke factoren bepalen de Google ranking van een keukenbedrijf en hoe verbeter je die systematisch.",
-  author: { "@type": "Person", name: "Thomas Ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
-  publisher: { "@type": "Organization", name: "Groeimaten", url: "https://groeimaten.com" },
+  author: { "@type": "Person", "@id": "https://groeimaten.com/over-ons/thomas-ghobadi#person", name: "Thomas Ghobadi", url: "https://groeimaten.com/over-ons/thomas-ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
+  publisher: { "@type": "Organization", "@id": "https://groeimaten.com/#organization", name: "Groeimaten", url: "https://groeimaten.com" },
   datePublished: "2026-07-13",
   url: "https://groeimaten.com/blog/google-ranking-keukenbedrijf",
 }
@@ -260,6 +261,7 @@ export default function BlogGoogleRankingKeukenbedrijfPage() {
                 Plan een gratis gesprek {arrowIcon}
               </Link>
             </div>
+            <AuthorBlock authors={["thomas"]} />
           </article>
         </div>
       </section>
