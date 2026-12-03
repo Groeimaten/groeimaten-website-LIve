@@ -90,6 +90,28 @@ export default function BlogLeadgeneratieKeukenbranchePage() {
               fontSize: "1.05rem",
             }}
           >
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> standaard leadgeneratie werkt niet in de keukenbranche, omdat de orderwaarde hoog is, het aankoopproces lang duurt en klanten intensief vergelijken. Kwalificeer daarom voor de afspraak met vragen over stijl, opleverdatum en budget. Volg aanvragen binnen een uur op en stuur automatische bevestigingen en herinneringen. Dat brengt het no-show percentage terug naar minder dan tien procent.
+              </p>
+            </div>
+            <p>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>Een standaard contactformulier zegt niets over koopmotivatie, budget of tijdshorizon.</li>
+              <li>Tien kwalitatieve afspraken per maand zijn beter dan dertig waarvan twintig niet verschijnen of nooit een offerte aanvragen.</li>
+              <li>Stuur op opkomstpercentage en offerteconversie, niet op het aantal aanvragen.</li>
+              <li>Automatische bevestigingen en herinneringen brengen no-shows van dertig tot veertig procent terug naar minder dan tien procent.</li>
+            </ul>
             <p>
               Leadgeneratie in de keukenbranche heeft een fundamenteel probleem dat standaard marketingmethoden niet oplossen: de orderwaarde is hoog, het aankoopproces duurt lang en de klant vergelijkt intensief. Een campagne die veel aanvragen genereert maar geen kwalitatieve showroomafspraken oplevert is duurder dan geen campagne voeren. Je betaalt voor leads die nooit klant worden.
             </p>

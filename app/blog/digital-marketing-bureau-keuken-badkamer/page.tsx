@@ -90,6 +90,29 @@ export default function BlogDigitalMarketingBureauPage() {
               fontSize: "1.05rem",
             }}
           >
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> kies een digital marketing bureau dat de keuken- en badkamersector kent. Een keuken kost gemiddeld 15.000 euro en de klant oriënteert weken tot maanden. Een gespecialiseerd bureau target op levensfase, kwalificeert aanvragen voor de showroomafspraak, schrijft niche content en stemt het budget af op seizoenspieken. Vraag naar cases met showroomafspraken en offerteconversies.
+              </p>
+            </div>
+            <p>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>Een keukenaankoop kost gemiddeld 15.000 euro, een badkamerrenovatie al snel 8.000 tot 25.000 euro.</li>
+              <li>Werk met meerdere contactmomenten en sterke beelden, niet met impulscampagnes.</li>
+              <li>Kwalificeer op budget, planning en type project voordat iemand in je agenda staat.</li>
+              <li>Stem je campagnebudget af op de seizoenspieken: vroeg in het jaar en na de zomer.</li>
+              <li>Beoordeel een bureau op showroomafspraken, offerteconversies en opkomstpercentage, niet op bereik en klikken.</li>
+            </ul>
             <p>
               Stel je voor: je belt een marketing bureau. Ze hebben mooie cases met restaurants, een fitnesscentrum en een autogarage. Ze vertellen je dat ze &ldquo;ook voor keuken- en badkamerbedrijven werken.&rdquo; Maar als je vraagt naar de gemiddelde doorlooptijd van een keukenaankoop, weten ze het niet. Als je vraagt hoe je showroomafspraken kunt filteren op koopintentie, krijg je een vaag antwoord.
             </p>

@@ -97,6 +97,29 @@ export default function BlogBadkamerLeadsGenerenPage() {
               fontSize: "1.05rem",
             }}
           >
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> badkamer leads genereer je met vier onderdelen. Meta Ads met voor en na video&apos;s maken je zichtbaar in de oriëntatiefase. Google Ads op specifieke zoekwoorden zoals &ldquo;complete badkamerrenovatie&rdquo; vangt koopklare zoekers. Een formulier met vragen naar budget, type badkamer en startdatum filtert niet-serieuze aanvragen. Retargeting brengt bezoekers terug die nog geen offerte aanvroegen.
+              </p>
+            </div>
+            <p>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>Een badkamerrenovatie kost gemiddeld 8.000 tot 25.000 euro, dus mensen oriënteren zich lang voordat ze contact opnemen.</li>
+              <li>Meta Ads met foto&apos;s en video&apos;s van afgerond werk bouwen naamsbekendheid op voordat iemand op Google zoekt.</li>
+              <li>Google Ads op specifieke zoekwoorden trekt aanvragen met een groter project en een hoger budget.</li>
+              <li>Vraag in je formulier naar budgetrange, type badkamer en beoogde startdatum.</li>
+              <li>Retargeting via Meta Ads toont websitebezoekers een recent afgerond badkamerproject.</li>
+            </ul>
             <p>
               Een badkamerrenovatie kost gemiddeld 8.000 tot 25.000 euro. Dat is een beslissing die mensen
               niet lichtzinnig nemen. Het oriëntatieproces begint vaak maanden voordat iemand contact opneemt.

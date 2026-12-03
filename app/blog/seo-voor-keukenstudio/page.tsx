@@ -97,6 +97,29 @@ export default function BlogSeoKeukenstudioPage() {
               fontSize: "1.05rem",
             }}
           >
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> SEO voor een keukenstudio draait om zichtbaar zijn in de eerste drie resultaten op het moment dat iemand een keuken zoekt. Werk aan drie gebieden: een snelle, mobielvriendelijke website die binnen drie seconden laadt, lokale pagina&apos;s per stad of regio en een actief Google Mijn Bedrijf-profiel met reviews. Resultaat vraagt maanden.
+              </p>
+            </div>
+            <p>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>Bezoekers via Google zijn warmer dan gemiddeld: ze willen een afspraak, een offerte of een prijs weten.</li>
+              <li>Lokale zoekopdrachten domineren, dus je wilt per stad of regio gevonden worden, ook in Google Maps.</li>
+              <li>Een keuken kost gemiddeld 15.000 tot meer dan 50.000 euro, dus je website moet ook vertrouwen wekken.</li>
+              <li>Geef foto&apos;s alt-teksten en goede bestandsnamen.</li>
+              <li>Core Web Vitals is de maatstaf van Google voor technische kwaliteit.</li>
+            </ul>
             <p>
               Een groot deel van de oriëntatie vindt tegenwoordig online plaats. Iemand typt &ldquo;keukenstudio
               [stad]&rdquo; of &ldquo;maatwerk keuken laten plaatsen&rdquo; en bekijkt de eerste drie resultaten. Als

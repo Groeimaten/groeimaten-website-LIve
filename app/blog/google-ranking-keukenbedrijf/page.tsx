@@ -98,6 +98,29 @@ export default function BlogGoogleRankingKeukenbedrijfPage() {
               fontSize: "1.05rem",
             }}
           >
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> je Google ranking als keukenbedrijf verbeter je in vier stappen. Zorg voor een laadtijd onder twee seconden op mobiel, HTTPS en geen gebroken links. Maak aparte pagina&apos;s per type keuken, stijl en werkgebied. Richt je Google Mijn Bedrijf-profiel volledig in en verzamel reviews. Bouw externe links op. Eerste verbeteringen zie je na drie tot zes maanden.
+              </p>
+            </div>
+            <p>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>Los eerst de technische problemen op die Google Search Console laat zien.</li>
+              <li>Maak per zoekvraag een concrete pagina, zoals &ldquo;moderne keukens Rotterdam&rdquo;.</li>
+              <li>Vul je Google Mijn Bedrijf-profiel met openingstijden, foto&apos;s van de showroom en actieve reviews.</li>
+              <li>Verzamel links van lokale leveranciers, brancheorganisaties en vakbladen.</li>
+              <li>Reken op twaalf maanden of langer voor een stabiele positie op competitieve zoektermen.</li>
+            </ul>
             <p>
               Een keukenaankoop begint bijna altijd online. Iemand die nadenkt over een nieuwe keuken
               start met zoeken: inspiratie, prijzen, merken, showrooms in de buurt. Die oriëntatiefase

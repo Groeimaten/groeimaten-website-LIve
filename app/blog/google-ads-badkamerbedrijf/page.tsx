@@ -47,7 +47,7 @@ const articleSchema = {
   author: { "@type": "Person", "@id": "https://groeimaten.com/over-ons/thomas-ghobadi#person", name: "Thomas Ghobadi", url: "https://groeimaten.com/over-ons/thomas-ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
   publisher: { "@type": "Organization", "@id": "https://groeimaten.com/#organization", name: "Groeimaten", url: "https://groeimaten.com" },
   datePublished: "2026-06-16",
-  dateModified: "2026-11-06",
+  dateModified: "2026-12-03",
   url: "https://groeimaten.com/blog/google-ads-badkamerbedrijf",
 }
 
@@ -120,7 +120,7 @@ export default function BlogGoogleAdsBadkamerbedrijfPage() {
               ingestelde campagne kost in korte tijd veel geld zonder een enkele kwalitatieve aanvraag op te leveren.
             </p>
             <p style={{ color: "oklch(55% 0 0)", fontSize: "0.88rem", marginTop: "12px" }}>
-              Thomas Ghobadi · 16 juni 2026 · bijgewerkt 6 november 2026 · 7 min lezen
+              Thomas Ghobadi · 16 juni 2026 · bijgewerkt 3 december 2026 · 7 min lezen
             </p>
           </div>
         </div>
@@ -136,6 +136,19 @@ export default function BlogGoogleAdsBadkamerbedrijfPage() {
               fontSize: "1.05rem",
             }}
           >
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> Google Ads levert een badkamerbedrijf koopklare aanvragen op als de basis klopt: exacte en zinsdeel matchende zoekwoorden met koopintentie, negatieve zoekwoorden, targeting op je eigen werkgebied en een aparte landingspagina per dienst. Bij een budget van 500 tot 1.000 euro per maand zijn tien tot vijftien kwalitatieve aanvragen realistisch, afhankelijk van regio en concurrentie.
+              </p>
+            </div>
             <p style={{ color: "oklch(92% 0 0)", fontWeight: 600 }}>
               Google Ads voor een badkamerbedrijf werkt als je adverteert op zoekopdrachten met koopintentie in je
               eigen regio, het verkeer naar een aparte landingspagina stuurt en aanvragen meet. Een klik kost bij
