@@ -291,6 +291,13 @@ export default function NicheHub(p: NicheHubProps) {
                 </Link>
               </div>
             ))}
+            <p>
+              Hoe snel worden bedrijven in deze branche beter gevonden? Lees ons{" "}
+              <Link href="/onderzoek/online-vindbaarheid-badkamer-keukenbedrijven" style={linkStyle}>
+                onderzoek naar de online vindbaarheid van badkamer- en keukenbedrijven
+              </Link>
+              .
+            </p>
 
             {p.secties.map((s) => (
               <section key={s.titel}>

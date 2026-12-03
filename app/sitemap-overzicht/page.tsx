@@ -46,6 +46,7 @@ const SECTIONS = [
       { href: "/online-marketing-sanitairbedrijven", label: "Online marketing sanitairbedrijven" },
       { href: "/online-marketing-installateurs", label: "Online marketing installateurs" },
       { href: "/online-marketing-tegelbedrijven", label: "Online marketing tegelbedrijven" },
+      { href: "/onderzoek/online-vindbaarheid-badkamer-keukenbedrijven", label: "Onderzoek online vindbaarheid badkamer- en keukenbedrijven" },
     ],
   },
   {
