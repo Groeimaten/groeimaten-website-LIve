@@ -98,6 +98,29 @@ export default function BlogAdvertentiebureauKeukenBadkamerPage() {
               fontSize: "1.05rem",
             }}
           >
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> zoek een advertentiebureau dat uitsluitend voor keuken-, badkamer- en bouwbedrijven werkt. Zo&apos;n bureau kent je doelgroep, de bezwaren van je klant en advertentieteksten die al getest zijn. Vraag welke klanten in jouw sector ze bedienen, wat hun gemiddelde kosten per aanvraag zijn en welke campagnes het beste werkten. Een vaag antwoord betekent te weinig ervaring.
+              </p>
+            </div>
+            <p>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>Een sectorspecialist begint op dag één met kennis van doelgroep, pijnpunten en geteste advertentieteksten.</li>
+              <li>Voor badkamerbedrijven pieken campagnes op momenten van urgentie, zoals een lekkage of een woning opknappen voor verkoop.</li>
+              <li>Bouwbedrijven werken deels via aanbesteding en vragen een andere aanpak dan consumentenmarketing.</li>
+              <li>Vraag een bureau naar klanten in jouw sector, de gemiddelde kosten per aanvraag en welke campagnes werkten en waarom.</li>
+              <li>Overstappen naar een specialist levert doorgaans lagere kosten per aanvraag en betere aanvragen op.</li>
+            </ul>
             <p>
               Wanneer een generiek advertentiebureau een campagne opstelt voor een keukenstudio, begint
               het met het begrijpen van de sector. Wat verkoopt een keukenstudio precies? Wie is de klant?

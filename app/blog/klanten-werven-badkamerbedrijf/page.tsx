@@ -97,6 +97,29 @@ export default function BlogKlantenWervenBadkamerbedrijfPage() {
               fontSize: "1.05rem",
             }}
           >
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> klanten werven voor een badkamerbedrijf doe je door aan te sluiten op een beslisproces van maanden. Bereik mensen in de oriëntatiefase met Meta Ads op Facebook en Instagram. Verzamel na elk project actief Google-reviews. Toon tien tot vijftien referentieprojecten met budget en duur. Reageer binnen een uur op offerte-aanvragen, want de klant vraagt ook concurrenten.
+              </p>
+            </div>
+            <p>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>Een badkamerrenovatie kost gemiddeld 8.000 tot 25.000 euro, bij volledige verbouwingen meer dan 40.000 euro.</li>
+              <li>Mensen beginnen hun zoektocht op Pinterest, Instagram of Houzz en pas daarna op Google.</li>
+              <li>Stuur tevreden klanten na elk project een directe link naar je Google-reviewpagina.</li>
+              <li>Gebruik foto&apos;s van afgeronde badkamers op je website en in je advertenties.</li>
+              <li>Reageer binnen een uur op aanvragen: dat levert structureel meer conversies op.</li>
+            </ul>
             <p>
               De gemiddelde badkamerrenovatie kost 8.000 tot 25.000 euro. Bij volledige verbouwingen met nieuwe
               installaties loopt het op tot meer dan 40.000 euro. Dat zijn beslissingen waar mensen maanden over

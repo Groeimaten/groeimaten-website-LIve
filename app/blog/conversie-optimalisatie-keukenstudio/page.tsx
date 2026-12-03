@@ -90,6 +90,30 @@ export default function BlogConversieOptimalisatieKeukenstudioPage() {
         <div className="container">
           <div style={{ maxWidth: "720px" }}>
 
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> meer showroomafspraken uit je bestaande bezoekers haal je met vier verbeteringen. Zorg dat je site op mobiel binnen drie seconden laadt. Maak direct duidelijk voor welk type klant je het beste resultaat levert. Verzamel actief Google-recensies, want met minder dan tien sta je zwak. Vervang &ldquo;vraag een offerte aan&rdquo; door een laagdrempelige rondleiding van 30 minuten.
+              </p>
+            </div>
+            <p style={{ lineHeight: "1.8", marginBottom: "20px" }}>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>Meer dan 60 procent van je bezoekers komt via mobiel. Test je laadtijd met Google PageSpeed Insights: een score onder 70 vraagt direct aanpak.</li>
+              <li>Gebruik geoptimaliseerde afbeeldingen in WebP-formaat met de juiste afmetingen.</li>
+              <li>Laat zien voor welk type klant je werkt, met concrete referentieprojecten.</li>
+              <li>Vraag tevreden klanten direct na plaatsing om een review, met een directe link naar je Google-profiel.</li>
+              <li>Kies een laagdrempelige eerste stap, zoals een rondleiding door de showroom.</li>
+            </ul>
+
             <ScrollReveal>
               <h2 style={{ fontSize: "1.5rem", fontWeight: 700, marginBottom: "16px", marginTop: "48px" }}>
                 Laadtijd op mobiel

@@ -90,6 +90,30 @@ export default function BlogMeerAanvragenKeukenstudioPage() {
         <div className="container">
           <div style={{ maxWidth: "720px" }}>
 
+            <div
+              style={{
+                backgroundColor: "oklch(14% 0 0)",
+                borderLeft: "3px solid oklch(65% 0.09 75)",
+                borderRadius: "8px",
+                padding: "20px 24px",
+                marginBottom: "32px",
+              }}
+            >
+              <p style={{ margin: 0 }}>
+                <strong style={{ color: "oklch(92% 0 0)" }}>Kort antwoord:</strong> meer aanvragen voor je keukenstudio haal je op drie plekken. Stuur advertenties op koopklare zoektermen met negatieve zoekwoorden. Geef op je website een duidelijke reden om voor jou te kiezen, echte recensies en een laagdrempelige actie. Reageer binnen een uur op elke aanvraag. Van 0,8 naar 1,6 procent conversie maakt van 16 aanvragen er 32.
+              </p>
+            </div>
+            <p style={{ lineHeight: "1.8", marginBottom: "20px" }}>
+              <strong>In het kort</strong>
+            </p>
+            <ul style={{ paddingLeft: "20px" }}>
+              <li>2.000 bezoekers bij 0,8 procent conversie geven 16 aanvragen, bij 1,6 procent zijn dat er 32.</li>
+              <li>Plek één: stuur op koopklare zoektermen en controleer wat mensen intypen.</li>
+              <li>Plek twee: een herkenbare reden om voor jou te kiezen, echte recensies en een vrijblijvend gesprek of rondleiding.</li>
+              <li>Plek drie: een automatische bevestigingsmail en binnen een uur een persoonlijk telefoontje.</li>
+              <li>De grootste winst zit meestal in de website zelf.</li>
+            </ul>
+
             <ScrollReveal>
               <p style={{ lineHeight: "1.8", marginBottom: "20px", marginTop: "48px" }}>
                 Een keukenstudio met 2.000 bezoekers per maand en een conversiepercentage van 0,8 procent ontvangt 16 aanvragen. Diezelfde studio met 1,6 procent conversie ontvangt er 32. Geen extra advertentiebudget, geen extra bezoekers. Alleen een betere website.
