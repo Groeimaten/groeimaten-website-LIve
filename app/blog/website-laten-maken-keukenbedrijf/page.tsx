@@ -277,7 +277,7 @@ export default function BlogWebsiteKeukenbedrijfPage() {
                 keuken website bouwen
               </Link>
               . Hoe de website past in de rest van je marketing lees je in{" "}
-              <Link href="/blog/online-marketing-keukenbranche" style={linkStyle}>
+              <Link href="/online-marketing-keukenzaken" style={linkStyle}>
                 online marketing voor de keukenbranche
               </Link>
               , en hoe je van bezoekers naar afspraken gaat op{" "}

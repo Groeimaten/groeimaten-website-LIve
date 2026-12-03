@@ -32,8 +32,9 @@ export default function ThomasGhobadiPage() {
         { label: "Bron van zijn cijfers", waarde: "het Groeimaten-dashboard met Search Console- en GA4-data van onze klanten" },
       ]}
       geschreven={[
-        { href: "/blog/online-marketing-badkamerbedrijf", label: "Online marketing voor badkamer- en sanitairbedrijven" },
-        { href: "/blog/online-marketing-keukenbranche", label: "Online marketing voor de keukenbranche" },
+        { href: "/online-marketing-badkamerbedrijven", label: "Online marketing voor badkamerbedrijven" },
+        { href: "/online-marketing-sanitairbedrijven", label: "Online marketing voor sanitairbedrijven" },
+        { href: "/online-marketing-keukenzaken", label: "Online marketing voor keukenzaken" },
         { href: "/blog/website-laten-maken-keukenbedrijf", label: "Website laten maken voor een keukenbedrijf" },
         { href: "/blog/google-ads-badkamerbedrijf", label: "Google Ads voor een badkamerbedrijf" },
         { href: "/blog/seo-voor-keukenstudio", label: "SEO voor een keukenstudio" },

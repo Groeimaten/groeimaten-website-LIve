@@ -35,17 +35,24 @@ const SECTIONS = [
       { href: "/blog/digital-marketing-bureau-keuken-badkamer", label: "Digital marketing bureau keuken badkamer" },
       { href: "/blog/website-laten-maken-keukenbedrijf", label: "Website laten maken keukenbedrijf" },
       { href: "/blog/seo-voor-aannemers", label: "SEO voor aannemers" },
-      { href: "/blog/online-marketing-badkamerbedrijf", label: "Online marketing badkamerbedrijf" },
       { href: "/blog/leadgeneratie-keukenbranche", label: "Leadgeneratie keukenbranche" },
+    ],
+  },
+  {
+    title: "Branches",
+    links: [
+      { href: "/online-marketing-badkamerbedrijven", label: "Online marketing badkamerbedrijven" },
+      { href: "/online-marketing-keukenzaken", label: "Online marketing keukenzaken" },
+      { href: "/online-marketing-sanitairbedrijven", label: "Online marketing sanitairbedrijven" },
+      { href: "/online-marketing-installateurs", label: "Online marketing installateurs" },
+      { href: "/online-marketing-tegelbedrijven", label: "Online marketing tegelbedrijven" },
     ],
   },
   {
     title: "Landingspagina's",
     links: [
-      { href: "/keukenstudio-marketing", label: "Marketing keukenstudio" },
       { href: "/badkamerbedrijf-seo", label: "SEO badkamerbedrijf" },
       { href: "/aannemer-google-ads", label: "Google Ads aannemer" },
-      { href: "/installateur-website", label: "Website installateur" },
       { href: "/leads-genereren-bouw", label: "Leads genereren bouw" },
       { href: "/marketingbureau-bouwsector", label: "Marketingbureau bouwsector" },
       { href: "/keukenbedrijf-google-ads", label: "Google Ads keukenbedrijf" },

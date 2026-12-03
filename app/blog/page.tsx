@@ -35,134 +35,6 @@ const blogPosts = [
     keyphrase: "Meer aanvragen keukenstudio",
   },
   {
-    slug: "leadgeneratie-bouwbedrijf",
-    titel: "Leadgeneratie voor bouwbedrijven: minder afhankelijk van wie je kent",
-    samenvatting:
-      "De meeste bouwbedrijven groeien via mond-tot-mondreclame. Dat werkt totdat het niet meer werkt. Hoe bouw je een eigen aanvragenstroom op die niet afhankelijk is van je netwerk?",
-    datum: "10 augustus 2026",
-    keyphrase: "Leadgeneratie bouwbedrijf",
-  },
-  {
-    slug: "seo-voor-elektriciens",
-    titel: "SEO voor elektriciens: gevonden worden terwijl je aan het werk bent",
-    samenvatting:
-      "Als iemand zoekt naar een elektricien in jouw stad, heeft hij al besloten dat hij er een nodig heeft. De vraag is alleen nog welke. Wie bovenaan staat, krijgt het telefoontje.",
-    datum: "10 augustus 2026",
-    keyphrase: "SEO voor elektriciens",
-  },
-  {
-    slug: "meer-klanten-loodgieter",
-    titel: "Meer klanten als loodgieter: structureel eigen aanvragen genereren",
-    samenvatting:
-      "Loodgieters die afhankelijk zijn van mond-tot-mondreclame groeien niet voorspelbaar. Hoe bouw je een constante stroom eigen aanvragen op via je website en Google?",
-    datum: "10 augustus 2026",
-    keyphrase: "Meer klanten loodgieter",
-  },
-  {
-    slug: "leads-genereren-elektricien",
-    titel: "Leads genereren als elektricien: eigen aanvragen versus leadplatforms",
-    samenvatting:
-      "Platforms verkopen leads aan meerdere elektriciens tegelijk. Eigen aanvragen via je website of advertenties komen alleen bij jou binnen. Wat is structureel goedkoper en effectiever?",
-    datum: "27 juli 2026",
-    keyphrase: "Leads genereren elektricien",
-  },
-  {
-    slug: "website-optimaliseren-bouwbedrijf",
-    titel: "Website optimaliseren als bouwbedrijf: meer aanvragen uit hetzelfde verkeer",
-    samenvatting:
-      "Een bouwbedrijf dat zijn conversiepercentage verdubbelt van 0,6 naar 1,2 procent krijgt dubbel zoveel aanvragen zonder extra advertentiebudget. Welke aanpassingen leveren het meeste op?",
-    datum: "27 juli 2026",
-    keyphrase: "Website optimaliseren bouwbedrijf",
-  },
-  {
-    slug: "google-ads-voor-loodgieters",
-    titel: "Google Ads voor loodgieters: bovenaan op het moment dat het telt",
-    samenvatting:
-      "Iemand met een gesprongen leiding googelt niet om zich te oriënteren. Hij googelt om zo snel mogelijk iemand te bereiken. Hoe richt je een Google Ads-campagne in die winstgevend is?",
-    datum: "27 juli 2026",
-    keyphrase: "Google Ads voor loodgieters",
-  },
-  {
-    slug: "meer-aanvragen-dakdekker",
-    titel: "Meer aanvragen als dakdekker: twee soorten klanten, twee aanpakken",
-    samenvatting:
-      "De spoedklant belt vandaag. De planklant vraagt drie offertes aan. Beide zijn waardevol maar vinden je op een andere manier. Hoe richt je marketing in die voor beide werkt?",
-    datum: "27 juli 2026",
-    keyphrase: "Meer aanvragen dakdekker",
-  },
-  {
-    slug: "seo-voor-schildersbedrijven",
-    titel: "SEO voor schildersbedrijven: gevonden worden in jouw regio",
-    samenvatting:
-      "SEO voor schildersbedrijven is vrijwel altijd lokaal. Hoe bouw je een positie op die maand na maand aanvragen oplevert, zonder elke maand advertentiebudget uit te geven?",
-    datum: "27 juli 2026",
-    keyphrase: "SEO voor schildersbedrijven",
-  },
-  {
-    slug: "marketingstrategie-renovatiebedrijf",
-    titel: "Marketingstrategie voor een renovatiebedrijf: wat werkt en wat kost geld",
-    samenvatting:
-      "Renovatieopdrachten hebben een lange aanlooptijd. Een goede marketingstrategie houdt rekening met het beslisproces en is aanwezig in elke fase. Welke kanalen werken en welke verspillen budget?",
-    datum: "20 juli 2026",
-    keyphrase: "Marketingstrategie voor renovatiebedrijf",
-  },
-  {
-    slug: "online-reputatie-aannemer",
-    titel: "Online reputatie als aannemer: hoe reviews je agenda vullen",
-    samenvatting:
-      "Een aannemer met 54 reviews trekt structureel meer aanvragen dan een aannemer met 12, ook als de website minder goed is. Hoe bouw je een sterke online reputatie op?",
-    datum: "20 juli 2026",
-    keyphrase: "Online reputatie aannemer",
-  },
-  {
-    slug: "naamsbekendheid-bouwbedrijf",
-    titel: "Naamsbekendheid vergroten als bouwbedrijf: wat werkt in de praktijk",
-    samenvatting:
-      "Naamsbekendheid en leadgeneratie zijn niet hetzelfde. Welke kanalen zorgen dat jouw bouwbedrijf herkend wordt op het moment dat iemand klaar is om te verbouwen?",
-    datum: "20 juli 2026",
-    keyphrase: "Naamsbekendheid bouwbedrijf vergroten",
-  },
-  {
-    slug: "content-marketing-aannemers",
-    titel: "Content marketing voor aannemers: vertrouwen opbouwen voor de eerste afspraak",
-    samenvatting:
-      "Iemand die een verbouwing van 50.000 euro plant, beslist niet op basis van één advertentie. Content marketing zorgt dat jij zichtbaar bent tijdens de maanden die daaraan voorafgaan.",
-    datum: "20 juli 2026",
-    keyphrase: "Content marketing voor aannemers",
-  },
-  {
-    slug: "conversie-optimalisatie-bouwbedrijf",
-    titel: "Conversie optimalisatie website bouwbedrijf: meer aanvragen uit hetzelfde verkeer",
-    samenvatting:
-      "Een bouwbedrijf dat zijn conversiepercentage verdubbelt van 0,6 naar 1,2 procent, krijgt dubbel zoveel aanvragen zonder extra advertentiebudget. Wat zijn de aanpassingen die het meeste opleveren?",
-    datum: "20 juli 2026",
-    keyphrase: "Conversie optimalisatie website bouwbedrijf",
-  },
-  {
-    slug: "online-zichtbaarheid-renovatiebedrijf",
-    titel: "Online zichtbaarheid renovatiebedrijf: zo bouw je een constante instroom op",
-    samenvatting:
-      "Renovatiebedrijven die uitsluitend op aanbevelingen draaien zijn kwetsbaar. Hoe bouw je een online fundament dat maand na maand aanvragen oplevert, ongeacht het netwerk?",
-    datum: "13 juli 2026",
-    keyphrase: "Online zichtbaarheid renovatiebedrijf",
-  },
-  {
-    slug: "google-ads-dakdekkers",
-    titel: "Google Ads voor dakdekkers: aanvragen op het moment dat het er toe doet",
-    samenvatting:
-      "Iemand met een daklekkage googelt direct. Google Ads voor dakdekkers zorgt dat jij op dat moment bovenaan staat. Hoe richt je een campagne in die winstgevend is?",
-    datum: "13 juli 2026",
-    keyphrase: "Google Ads voor dakdekkers",
-  },
-  {
-    slug: "meer-opdrachten-aannemer-online",
-    titel: "Meer opdrachten als aannemer via online kanalen: wat werkt en wat niet",
-    samenvatting:
-      "Aannemers die uitsluitend op aanbevelingen vertrouwen, zijn afhankelijk van hun netwerk. Welke online kanalen leveren structureel meer opdrachten op?",
-    datum: "13 juli 2026",
-    keyphrase: "Meer opdrachten aannemer online",
-  },
-  {
     slug: "advertentiebureau-keuken-badkamer",
     titel: "Advertentiebureau keuken badkamer bouw: wat je echt zoekt in een partner",
     samenvatting:
@@ -179,38 +51,6 @@ const blogPosts = [
     keyphrase: "Google ranking keukenbedrijf",
   },
   {
-    slug: "online-marketing-renovatiebedrijf",
-    titel: "Online marketing voor een renovatiebedrijf: wat echt werkt",
-    samenvatting:
-      "Renovatieopdrachten komen niet vanzelf. Wie alleen vertrouwt op doorverwijzingen zit afhankelijk van zijn netwerk. Welke kanalen werken echt voor renovatiebedrijven?",
-    datum: "6 juli 2026",
-    keyphrase: "Online marketing renovatiebedrijf",
-  },
-  {
-    slug: "google-ads-voor-installateurs",
-    titel: "Google Ads voor installateurs: zo trek je klanten die vandaag zoeken",
-    samenvatting:
-      "Wie een loodgieter of elektricien zoekt, wacht niet. Die persoon googelt direct. Google Ads voor installateurs zorgt dat jij op dat moment bovenaan staat.",
-    datum: "6 juli 2026",
-    keyphrase: "Google Ads voor installateurs",
-  },
-  {
-    slug: "seo-specialist-bouwsector",
-    titel: "SEO specialist voor de bouwsector: wat je moet weten voor je kiest",
-    samenvatting:
-      "Elke SEO specialist beweert dat hij voor iedereen werkt. Maar resultaten hangen sterk af van sectorkennis. Wat onderscheidt een echte bouwspecialist?",
-    datum: "6 juli 2026",
-    keyphrase: "SEO specialist bouwsector",
-  },
-  {
-    slug: "leadgeneratie-sanitairbedrijf",
-    titel: "Leadgeneratie voor sanitairbedrijven: van aanvraag tot afspraak",
-    samenvatting:
-      "Sanitairbedrijven hebben twee soorten klanten: spoedgevallen en renovatieklanten. Effectieve leadgeneratie bereikt beide groepen op het juiste moment.",
-    datum: "6 juli 2026",
-    keyphrase: "Leadgeneratie sanitairbedrijf",
-  },
-  {
     slug: "badkamer-leads-genereren",
     titel: "Badkamer leads genereren: de aanpak die ook kwalitatieve aanvragen oplevert",
     samenvatting:
@@ -219,44 +59,12 @@ const blogPosts = [
     keyphrase: "Badkamer leads genereren",
   },
   {
-    slug: "online-marketing-keukenbranche",
-    titel: "Online marketing voor de keukenbranche: wat echt werkt",
-    samenvatting:
-      "Een keukenaankoop van 15.000 tot 50.000 euro vraagt om een andere marketingaanpak dan een standaard product. Welke kanalen passen bij het lange aankoopproces in de keukenbranche?",
-    datum: "29 juni 2026",
-    keyphrase: "Online marketing keukenbranche",
-  },
-  {
-    slug: "adverteren-bouwbedrijf",
-    titel: "Adverteren als bouwbedrijf: welke kanalen leveren echt op",
-    samenvatting:
-      "Veel bouwbedrijven adverteren pas wanneer de agenda leegloopt. Welke kanalen werken voor aannemers en renovatiebedrijven, en wat kun je veilig overslaan?",
-    datum: "29 juni 2026",
-    keyphrase: "Adverteren bouwbedrijf",
-  },
-  {
-    slug: "website-aannemer-laten-maken",
-    titel: "Website laten maken als aannemer: dit zijn de vereisten",
-    samenvatting:
-      "Veel aannemers hebben een website die er goed uitziet maar weinig aanvragen oplevert. Het probleem zit zelden in het design. Wat telt echt bij een aannemerswebsite?",
-    datum: "29 juni 2026",
-    keyphrase: "Website aannemer laten maken",
-  },
-  {
     slug: "klanten-werven-badkamerbedrijf",
     titel: "Klanten werven voor een badkamerbedrijf: zo pak je het structureel aan",
     samenvatting:
       "Een badkamerrenovatie kost 8.000 tot 25.000 euro en vraagt maanden voorbereiding. Hoe zorg je als badkamerbedrijf voor een constante stroom nieuwe klanten?",
     datum: "29 juni 2026",
     keyphrase: "Klanten werven badkamerbedrijf",
-  },
-  {
-    slug: "seo-bouwbedrijf",
-    titel: "SEO voor bouwbedrijven: gevonden worden zonder te adverteren",
-    samenvatting:
-      "Google Ads stopt zodra het budget op is. SEO niet. Een bouwbedrijf met een sterke organische positie trekt maand na maand aanvragen aan. Hoe bouw je die positie op?",
-    datum: "29 juni 2026",
-    keyphrase: "SEO bouwbedrijf",
   },
   {
     slug: "digital-marketing-bureau-keuken-badkamer",
@@ -275,22 +83,6 @@ const blogPosts = [
     keyphrase: "Website laten maken keukenbedrijf",
   },
   {
-    slug: "seo-voor-aannemers",
-    titel: "SEO voor aannemers: gevonden worden door de juiste opdrachtgevers",
-    samenvatting:
-      "Mond-tot-mondreclame heeft zijn grenzen. Aannemers die structureel groeien bouwen ook online een positie op. Hoe werkt SEO specifiek voor aannemers?",
-    datum: "22 juni 2026",
-    keyphrase: "SEO voor aannemers",
-  },
-  {
-    slug: "online-marketing-badkamerbedrijf",
-    titel: "Online marketing voor badkamer- en sanitairbedrijven: van zichtbaarheid naar showroomafspraken",
-    samenvatting:
-      "Een badkamer is geen impulsaankoop. Welke marketingkanalen werken echt voor badkamer- en sanitairbedrijven, met marktcijfers en eigen metingen?",
-    datum: "22 juni 2026",
-    keyphrase: "Online marketing badkamerbedrijf",
-  },
-  {
     slug: "leadgeneratie-keukenbranche",
     titel: "Leadgeneratie in de keukenbranche: waarom standaard marketing hier niet werkt",
     samenvatting:
@@ -307,36 +99,12 @@ const blogPosts = [
     keyphrase: "SEO voor keukenstudio",
   },
   {
-    slug: "leads-genereren-bouwsector",
-    titel: "Leads genereren in de bouwsector: wat werkt en wat niet",
-    samenvatting:
-      "Mond-tot-mondreclame werkt, maar het is onvoorspelbaar. Hoe genereer je als bouwbedrijf structureel kwalitatieve aanvragen?",
-    datum: "16 juni 2026",
-    keyphrase: "Leads genereren bouwsector",
-  },
-  {
-    slug: "meer-klanten-aannemer",
-    titel: "Meer klanten als aannemer zonder cold calling",
-    samenvatting:
-      "Druk zijn is niet hetzelfde als groeien. Aannemers die de juiste klanten aantrekken, doen een paar dingen structureel anders.",
-    datum: "16 juni 2026",
-    keyphrase: "Meer klanten aannemer",
-  },
-  {
     slug: "google-ads-badkamerbedrijf",
     titel: "Google Ads voor je badkamerbedrijf: zo wordt elk euro goed besteed",
     samenvatting:
       "Google Ads is een van de meest directe manieren om klanten te bereiken die actief zoeken. Maar een slecht ingestelde campagne kost meer dan hij oplevert.",
     datum: "16 juni 2026",
     keyphrase: "Google Ads badkamerbedrijf",
-  },
-  {
-    slug: "lokale-vindbaarheid-installateurs",
-    titel: "Lokale vindbaarheid voor installateurs: van onzichtbaar naar pagina 1",
-    samenvatting:
-      "Als iemand een installateur zoekt in jouw regio en jij staat er niet bij, belt hij iemand anders. Hoe verbeter je je lokale zichtbaarheid?",
-    datum: "16 juni 2026",
-    keyphrase: "Lokale vindbaarheid installateurs",
   },
 ]
 
@@ -374,6 +142,24 @@ export default function BlogIndexPage() {
 
       <section className="service-detail" style={{ paddingTop: "60px", paddingBottom: "80px" }}>
         <div className="container">
+          <nav aria-label="Online marketing per branche" style={{ marginBottom: "48px" }}>
+            <h2 style={{ fontSize: "1.3rem", fontWeight: 700, color: "oklch(95% 0 0)", marginBottom: "16px" }}>Begin bij je branche</h2>
+            <ul style={{ display: "flex", flexWrap: "wrap", gap: "12px", listStyle: "none", padding: 0, margin: 0 }}>
+              {[
+                ["/online-marketing-badkamerbedrijven", "Badkamerbedrijven"],
+                ["/online-marketing-keukenzaken", "Keukenzaken"],
+                ["/online-marketing-sanitairbedrijven", "Sanitairbedrijven"],
+                ["/online-marketing-installateurs", "Installateurs"],
+                ["/online-marketing-tegelbedrijven", "Tegelbedrijven"],
+              ].map(([href, label]) => (
+                <li key={href}>
+                  <Link href={href} style={{ display: "inline-block", padding: "10px 18px", borderRadius: "999px", border: "1px solid oklch(65% 0.09 75)", color: "oklch(85% 0.05 75)", textDecoration: "none", fontWeight: 600 }}>
+                    Online marketing voor {label.toLowerCase()}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           <div
             style={{
               display: "grid",
