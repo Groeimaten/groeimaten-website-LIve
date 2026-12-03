@@ -3,14 +3,14 @@ import Link from "next/link"
 import ScrollReveal from "@/components/ScrollReveal"
 
 export const metadata: Metadata = {
-  title: "SEO voor Badkamerbedrijven",
+  title: "SEO voor badkamerbedrijven: gevonden op badkamerrenovatie in je regio",
   description:
-    "Groeimaten verzorgt SEO voor badkamerbedrijven in Nederland. Gevonden worden door koopklare klanten die zoeken naar badkamerrenovatie of een nieuwe badkamer.",
+    "SEO voor badkamerbedrijven: gevonden worden door klanten die zoeken op badkamerrenovatie of een nieuwe badkamer in je regio, in Google en in AI-zoekmachines. Zo pak je het aan.",
   alternates: {
     canonical: "https://groeimaten.com/badkamerbedrijf-seo",
   },
   openGraph: {
-    title: "SEO voor Badkamerbedrijven | Groeimaten",
+    title: "SEO voor badkamerbedrijven: gevonden op badkamerrenovatie in je regio",
     description:
       "Groeimaten verzorgt SEO voor badkamerbedrijven. Gevonden worden door koopklare klanten die zoeken naar badkamerrenovatie.",
     url: "https://groeimaten.com/badkamerbedrijf-seo",

@@ -2112,13 +2112,13 @@
     text-align: center;
 }
 
-.footer__bottom p { font-size: 0.78rem; color: rgba(255,255,255,0.45); }
+.footer__bottom p { font-size: 0.78rem; color: rgba(255,255,255,0.62); }
 
 .footer__legal { display: flex; gap: 24px; }
 
 .footer__legal a {
     font-size: 0.78rem;
-    color: rgba(255,255,255,0.5);
+    color: rgba(255,255,255,0.62);
     transition: color var(--transition);
 }
 .footer__legal a:hover { color: rgba(255,255,255,0.8); }
