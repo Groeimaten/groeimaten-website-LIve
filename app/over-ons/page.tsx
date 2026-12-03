@@ -4,6 +4,7 @@ import ScrollReveal from "@/components/ScrollReveal"
 import ReviewsMarquee from "@/components/ReviewsMarquee"
 import { KIGO_LIVE } from "@/lib/features"
 import { GoogleScore } from "@/components/GoogleScore"
+import { OMSCHRIJVING, ORG_ID, personSchema } from "@/lib/entity"
 
 export const metadata: Metadata = {
   title: "Over Groeimaten | Marketing bureau keuken, badkamer en bouw",
@@ -37,26 +38,17 @@ const breadcrumbSchema = {
 
 const teamSchema = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "Groeimaten",
-  url: "https://groeimaten.com",
-  description:
-    "Digital marketing bureau gespecialiseerd in keuken, badkamer en bouw. Opgericht door Jelle Westerbroek en Thomas Ghobadi.",
-  foundingDate: "2024",
-  employee: [
-    {
-      "@type": "Person",
-      name: "Thomas Ghobadi",
-      jobTitle: "Co-founder en CEO",
-      knowsAbout: ["Website development", "SEO", "Google ranking", "Conversie-optimalisatie"],
-    },
-    {
-      "@type": "Person",
-      name: "Jelle Westerbroek",
-      jobTitle: "Co-founder en CMO",
-      knowsAbout: ["Meta Ads", "Funnel-strategie", "Lead-opvolging", "Campagne-optimalisatie"],
-    },
-  ],
+  "@type": "AboutPage",
+  url: "https://groeimaten.com/over-ons",
+  name: "Over Groeimaten",
+  description: OMSCHRIJVING,
+  mainEntity: {
+    "@id": ORG_ID,
+    "@type": "Organization",
+    name: "Groeimaten",
+    description: OMSCHRIJVING,
+    employee: [personSchema("thomas"), personSchema("jelle")],
+  },
 }
 
 export default function OverOnsPage() {
@@ -116,6 +108,7 @@ export default function OverOnsPage() {
                 <h2 className="section-title section-title--white">
                   Sanitair- en keukenbedrijven volledig ontzorgen van marketing
                 </h2>
+                <p>{OMSCHRIJVING}</p>
                 <p>
                   Van onbekende consument tot showroomafspraak die daadwerkelijk opdaagt. Dat is waar we elke dag aan
                   werken. We geloven dat elk premium keuken- of sanitairbedrijf recht heeft op marketing die écht werkt.
@@ -252,6 +245,9 @@ export default function OverOnsPage() {
                   <span className="founder-trait">SEO</span>
                   <span className="founder-trait">Conversie-optimalisatie</span>
                 </div>
+                <p style={{ marginTop: "20px" }}>
+                  <Link href="/over-ons/thomas-ghobadi" style={{ color: "oklch(72% 0.09 75)", fontWeight: 600, display: "inline-flex", alignItems: "center", gap: "8px" }}>Meer over Thomas en wat hij schreef {arrowIcon}</Link>
+                </p>
               </div>
             </ScrollReveal>
           </div>
@@ -280,6 +276,9 @@ export default function OverOnsPage() {
                   <span className="founder-trait">Lead-opvolging</span>
                   <span className="founder-trait">Campagne-optimalisatie</span>
                 </div>
+                <p style={{ marginTop: "20px" }}>
+                  <Link href="/over-ons/jelle-westerbroek" style={{ color: "oklch(72% 0.09 75)", fontWeight: 600, display: "inline-flex", alignItems: "center", gap: "8px" }}>Meer over Jelle en wat hij schreef {arrowIcon}</Link>
+                </p>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={2}>

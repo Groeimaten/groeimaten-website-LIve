@@ -9,6 +9,7 @@ import KigoTeaser from "@/components/KigoTeaser"
 import { KIGO_LIVE } from "@/lib/features"
 import { salesFaq } from "@/lib/faq"
 import { GoogleScore } from "@/components/GoogleScore"
+import { OMSCHRIJVING } from "@/lib/entity"
 
 const OFFER_DESCRIPTION =
   "15 echte showroomafspraken in 90 dagen, gegarandeerd. Halen we het niet, dan werken we gratis door. Meta Ads en Google Ads voor keuken- en badkamerbedrijven."
@@ -305,6 +306,20 @@ export default function HomePage() {
       </section>
 
       {KIGO_LIVE && <KigoTeaser />}
+
+      {/* OVER GROEIMATEN: vaste omschrijving, letterlijk gelijk aan /over-ons, footer, schema en llms.txt */}
+      <section className="lean-section lean-section--alt" id="over-groeimaten">
+        <div className="container">
+          <ScrollReveal className="lean-head">
+            <span className="lean-label">Over Groeimaten</span>
+            <h2 className="lean-title">Wie zijn wij?</h2>
+            <p style={{ marginTop: "16px" }}>{OMSCHRIJVING}</p>
+          </ScrollReveal>
+          <div className="lean-center">
+            <Link href="/over-ons" className="lean-link">Maak kennis met Jelle en Thomas <ArrowRight /></Link>
+          </div>
+        </div>
+      </section>
 
       {/* FAQ */}
       <section className="lean-section" id="faq">

@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import ScrollReveal from "@/components/ScrollReveal"
+import AuthorBlock from "@/components/AuthorBlock"
 
 export const metadata: Metadata = {
   title: "SEO voor keukenstudio's: zo word je gevonden door koopklare klanten",
@@ -44,8 +45,8 @@ const articleSchema = {
   headline: "SEO voor keukenstudio's: zo word je gevonden door koopklare klanten",
   description:
     "Keukenstudio's die bovenaan Google staan trekken andere klanten aan. Hoe werkt SEO voor een keukenstudio en wat zijn de drie gebieden die direct verschil maken?",
-  author: { "@type": "Person", name: "Thomas Ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
-  publisher: { "@type": "Organization", name: "Groeimaten", url: "https://groeimaten.com" },
+  author: { "@type": "Person", "@id": "https://groeimaten.com/over-ons/thomas-ghobadi#person", name: "Thomas Ghobadi", url: "https://groeimaten.com/over-ons/thomas-ghobadi", sameAs: "https://www.linkedin.com/in/thomasghobadi/" },
+  publisher: { "@type": "Organization", "@id": "https://groeimaten.com/#organization", name: "Groeimaten", url: "https://groeimaten.com" },
   datePublished: "2026-06-16",
   url: "https://groeimaten.com/blog/seo-voor-keukenstudio",
 }
@@ -216,6 +217,7 @@ export default function BlogSeoKeukenstudioPage() {
                 Plan een gratis gesprek {arrowIcon}
               </Link>
             </div>
+            <AuthorBlock authors={["thomas"]} />
           </article>
         </div>
       </section>
