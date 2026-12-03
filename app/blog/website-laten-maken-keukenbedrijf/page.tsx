@@ -3,16 +3,16 @@ import Link from "next/link"
 import AuthorBlock from "@/components/AuthorBlock"
 
 export const metadata: Metadata = {
-  title: "Website laten maken als keukenbedrijf: wat werkt en wat je kunt overslaan",
+  title: "Website laten maken voor je keukenwinkel of keukenbedrijf: wat werkt",
   description:
-    "Een website voor een keukenbedrijf is geen standaard project. Welke elementen maken echt het verschil en wat kun je veilig weglaten? Groeimaten legt het uit.",
+    "Website laten maken voor je keukenwinkel? Zo levert hij showroomafspraken op: eigen projectfoto's, laden onder 2,5 seconde, een afspraakknop op elke pagina. Met checklist.",
   alternates: {
     canonical: "https://groeimaten.com/blog/website-laten-maken-keukenbedrijf",
   },
   openGraph: {
-    title: "Website laten maken als keukenbedrijf: wat werkt en wat je kunt overslaan",
+    title: "Website laten maken voor je keukenwinkel of keukenbedrijf: wat werkt",
     description:
-      "Welke elementen maken echt het verschil voor een keukenbedrijf website? Groeimaten legt het uit.",
+      "Zo levert de website van een keukenwinkel showroomafspraken op. Met checklist en eigen laadtijdmeting.",
     url: "https://groeimaten.com/blog/website-laten-maken-keukenbedrijf",
   },
 }

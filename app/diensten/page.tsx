@@ -8,7 +8,7 @@ import { KIGO_LIVE } from "@/lib/features"
 import { GoogleScore } from "@/components/GoogleScore"
 
 export const metadata: Metadata = {
-  title: "Marketingdiensten voor keuken, badkamer en bouw",
+  title: "Marketingdiensten voor badkamer-, keuken- en sanitairbedrijven",
   description:
     KIGO_LIVE
       ? "Meta Ads, Google Ads en Kigo, onze eigen AI-tool, voor keuken-, badkamer- en bouwbedrijven. Aangevuld met websites en SEO als basis onder je campagnes."
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     canonical: "https://groeimaten.com/diensten",
   },
   openGraph: {
-    title: "Marketingdiensten voor keuken, badkamer en bouw | Groeimaten",
+    title: "Marketingdiensten voor badkamer-, keuken- en sanitairbedrijven | Groeimaten",
     description:
       "Meta Ads, Google Ads, website development en SEO voor keuken-, badkamer- en bouwbedrijven. Alles onder één dak.",
     url: "https://groeimaten.com/diensten",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Marketingdiensten voor keuken, badkamer en bouw | Groeimaten",
+    title: "Marketingdiensten voor badkamer-, keuken- en sanitairbedrijven | Groeimaten",
     description:
       "Meta Ads, Google Ads, website development en SEO voor keuken-, badkamer- en bouwbedrijven. Groeimaten levert alles onder één dak.",
   },
