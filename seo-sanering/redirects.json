@@ -1,7 +1,7 @@
 [
   {
     "source": "/blog/adverteren-bouwbedrijf",
-    "destination": "/badkamerinstallateur-adverteren"
+    "destination": "/online-marketing-installateurs"
   },
   {
     "source": "/blog/conversie-optimalisatie-bouwbedrijf",
@@ -41,15 +41,15 @@
   },
   {
     "source": "/blog/marketing-verwarmingsbedrijf",
-    "destination": "/blog/online-marketing-badkamerbedrijf"
+    "destination": "/online-marketing-badkamerbedrijven"
   },
   {
     "source": "/blog/marketingstrategie-renovatiebedrijf",
-    "destination": "/blog/online-marketing-keukenbranche"
+    "destination": "/online-marketing-keukenzaken"
   },
   {
     "source": "/blog/meer-aanvragen-dakdekker",
-    "destination": "/blog/leadgeneratie-sanitairbedrijf"
+    "destination": "/online-marketing-sanitairbedrijven"
   },
   {
     "source": "/prijzen",
@@ -58,5 +58,49 @@
   {
     "source": "/ervaringen",
     "destination": "/reviews"
+  },
+  {
+    "source": "/blog/online-marketing-badkamerbedrijf",
+    "destination": "/online-marketing-badkamerbedrijven"
+  },
+  {
+    "source": "/blog/online-marketing-keukenbranche",
+    "destination": "/online-marketing-keukenzaken"
+  },
+  {
+    "source": "/keukenstudio-marketing",
+    "destination": "/online-marketing-keukenzaken"
+  },
+  {
+    "source": "/blog/leadgeneratie-sanitairbedrijf",
+    "destination": "/online-marketing-sanitairbedrijven"
+  },
+  {
+    "source": "/badkamerinstallateur-adverteren",
+    "destination": "/online-marketing-installateurs"
+  },
+  {
+    "source": "/digitale-marketing-installatiebedrijf",
+    "destination": "/online-marketing-installateurs"
+  },
+  {
+    "source": "/installateur-website",
+    "destination": "/online-marketing-installateurs"
+  },
+  {
+    "source": "/landingspagina-installateur",
+    "destination": "/online-marketing-installateurs"
+  },
+  {
+    "source": "/facebook-advertenties-installateur",
+    "destination": "/online-marketing-installateurs"
+  },
+  {
+    "source": "/tegelzettersbedrijf-marketing",
+    "destination": "/online-marketing-tegelbedrijven"
+  },
+  {
+    "source": "/website-laten-maken-tegelzettersbedrijf",
+    "destination": "/online-marketing-tegelbedrijven"
   }
 ]

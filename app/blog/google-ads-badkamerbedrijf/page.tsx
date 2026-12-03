@@ -377,7 +377,7 @@ export default function BlogGoogleAdsBadkamerbedrijfPage() {
                 Meta Ads voor badkamerbedrijven
               </Link>
               . Hoe alle kanalen samenwerken lees je in{" "}
-              <Link href="/blog/online-marketing-badkamerbedrijf" style={{ color: "oklch(65% 0.09 75)" }}>
+              <Link href="/online-marketing-badkamerbedrijven" style={{ color: "oklch(65% 0.09 75)" }}>
                 online marketing voor badkamerbedrijven
               </Link>
               .

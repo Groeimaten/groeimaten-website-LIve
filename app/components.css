@@ -2128,7 +2128,7 @@
     .footer__brand { grid-column: 1 / -1; }
 }
 @media (min-width: 1024px) {
-    .footer__inner { grid-template-columns: 2fr 1fr 1fr 1.5fr; }
+    .footer__inner { grid-template-columns: 2fr 1fr 1fr 1fr 1.5fr; }
     .footer__brand { grid-column: auto; }
     .footer__bottom-inner { flex-direction: row; justify-content: space-between; text-align: left; }
 }

@@ -22,6 +22,16 @@ export default function Footer() {
             <li><Link href="/diensten#seo">Google &amp; AI Ranking</Link></li>
           </ul>
         </nav>
+        <nav className="footer__nav" aria-label="Branches navigatie">
+          <h3>Branches</h3>
+          <ul>
+            <li><Link href="/online-marketing-badkamerbedrijven">Badkamerbedrijven</Link></li>
+            <li><Link href="/online-marketing-keukenzaken">Keukenzaken</Link></li>
+            <li><Link href="/online-marketing-sanitairbedrijven">Sanitairbedrijven</Link></li>
+            <li><Link href="/online-marketing-installateurs">Installateurs</Link></li>
+            <li><Link href="/online-marketing-tegelbedrijven">Tegelbedrijven</Link></li>
+          </ul>
+        </nav>
         <nav className="footer__nav" aria-label="Bedrijf navigatie">
           <h3>Bedrijf</h3>
           <ul>
@@ -62,7 +72,7 @@ export default function Footer() {
       </div>
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
-          <p>&copy; 2025–2026 Groeimaten. KVK 42025801 · BTW NL869360309B01</p>
+          <p>&copy; 2025-2026 Groeimaten. KVK 42025801 · BTW NL869360309B01</p>
           <div className="footer__legal">
             <a href="/algemene-voorwaarden.pdf" target="_blank" rel="noopener noreferrer">Algemene voorwaarden</a>
             <a href="/privacy">Privacybeleid</a>

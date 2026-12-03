@@ -38,6 +38,7 @@ export const metadata: Metadata = {
 type FunnelCase = {
   num: string
   name: string
+  slug: string
   logo: string
   logoOnDark?: boolean
   desc: string
@@ -52,6 +53,7 @@ const funnelCases: FunnelCase[] = [
   {
     num: "Case 03 · Meta Ads",
     name: "Bakker Tegels en Badkamers",
+    slug: "bakker-tegels-en-badkamers",
     logo: "/logos/bakker-slider.webp",
     desc: "Tegel- en badkamerspecialist in Vlaardingen. Doel: een vaste stroom badkameraanvragen van mensen die echt gaan verbouwen.",
     results: [
@@ -72,6 +74,7 @@ const funnelCases: FunnelCase[] = [
   {
     num: "Case 04 · Meta Ads",
     name: "Grando Keukens Hazerswoude",
+    slug: "grando-keukens-hazerswoude",
     logo: "/logos/grando-slider.svg",
     logoOnDark: true,
     desc: "Keukenzaak in Hazerswoude-Dorp. Doel: meer showroomafspraken in een regio met veel concurrentie.",
@@ -222,6 +225,7 @@ export default function CasesPage() {
                 <div className="case-full__outcome">
                   <h4>Het resultaat</h4>
                   <p>In ruim 13 maanden: 312 aanvragen voor €25,52 per stuk, 45 showroombezoeken voor €177 per bezoek en 13 nieuwe klanten. Samen €279.875 omzet exclusief btw bij €7.963 adspend.</p>
+                    <p style={{ marginTop: "12px" }}><Link href="/cases/stoop-keukens" style={{ color: "oklch(72% 0.09 75)", fontWeight: 600 }}>Lees de volledige case met cijfers &rarr;</Link></p>
                 </div>
               </div>
             </article>
@@ -267,6 +271,7 @@ export default function CasesPage() {
                 <div className="case-full__outcome">
                   <h4>Het resultaat</h4>
                   <p>Sinds januari 2026: 294 aanvragen voor maximaal €26,80 per stuk, 30 showroomafspraken en 2 verkochte keukens. Goed voor minimaal €41.859 omzet excl. btw. Nog niet elke afspraak heeft een uitkomst, dus dit cijfer kan alleen nog stijgen.</p>
+                    <p style={{ marginTop: "12px" }}><Link href="/cases/marquardt-kuchen-amersfoort" style={{ color: "oklch(72% 0.09 75)", fontWeight: 600 }}>Lees de volledige case met cijfers &rarr;</Link></p>
                 </div>
               </div>
             </article>
@@ -316,6 +321,7 @@ export default function CasesPage() {
                   <div className="case-full__outcome">
                     <h4>Het resultaat</h4>
                     <p>{c.outcome}</p>
+                    <p style={{ marginTop: "12px" }}><Link href={`/cases/${c.slug}`} style={{ color: "oklch(72% 0.09 75)", fontWeight: 600 }}>Lees de volledige case met cijfers &rarr;</Link></p>
                   </div>
                 </div>
               </article>
@@ -369,6 +375,7 @@ export default function CasesPage() {
                 <div className="case-full__outcome">
                   <h4>Het resultaat</h4>
                   <p>Drie trage verouderde sites vervangen door één razendsnelle webshop. Nu zijn meer dan 400 sanitairproducten direct online te bestellen.</p>
+                    <p style={{ marginTop: "12px" }}><Link href="/cases/ter-haar-tegeltechniek" style={{ color: "oklch(72% 0.09 75)", fontWeight: 600 }}>Lees de volledige case met cijfers &rarr;</Link></p>
                 </div>
               </div>
             </article>

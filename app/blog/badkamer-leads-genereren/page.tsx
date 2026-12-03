@@ -205,7 +205,7 @@ export default function BlogBadkamerLeadsGenerenPage() {
             </p>
             <p>
               Hoe Google Ads, Meta Ads en SEO samen een plan vormen, lees je in{" "}
-              <Link href="/blog/online-marketing-badkamerbedrijf" style={{ color: "oklch(65% 0.09 75)" }}>
+              <Link href="/online-marketing-badkamerbedrijven" style={{ color: "oklch(65% 0.09 75)" }}>
                 online marketing voor badkamer- en sanitairbedrijven
               </Link>
               .
