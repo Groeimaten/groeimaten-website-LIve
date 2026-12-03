@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/online-marketing-sanitairbedrijven`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE_URL}/online-marketing-installateurs`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE_URL}/online-marketing-tegelbedrijven`, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${BASE_URL}/onderzoek/online-vindbaarheid-badkamer-keukenbedrijven`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE_URL}/cases/stoop-keukens`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE_URL}/cases/marquardt-kuchen-amersfoort`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE_URL}/cases/bakker-tegels-en-badkamers`, changeFrequency: 'monthly', priority: 0.7 },

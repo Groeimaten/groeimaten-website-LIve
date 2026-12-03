@@ -1,25 +1,71 @@
 # Groeimaten
 
-> Groeimaten is een marketingbureau gespecialiseerd in de keuken- en
-> sanitairbranche in Nederland. Wij helpen keukenzaken, badkamerspecialisten
-> en sanitairinstallateurs aan meer geplande strategiegesprekken via SEO,
-> Google Ads, Meta Ads en website-ontwikkeling.
+> Groeimaten is een marketingbureau voor badkamer-, keuken-, sanitair-, installatie- en tegelbedrijven in heel Nederland, opgericht door Jelle Westerbroek en Thomas Ghobadi. Met Meta Ads, Google Ads, SEO en snelle websites zorgen we voor geplande showroomafspraken. Bij vier klanten leverde dat samen ruim 1.100 aanvragen en meer dan 390.000 euro omzet op.
 
-Groeimaten werkt uitsluitend voor bedrijven in keuken en sanitair of
-badkamer, niets anders. Diensten: Meta Ads & Funnels, Website Development,
-Google & AI Ranking.
+Groeimaten werkt alleen voor badkamer-, keuken-, sanitair-, installatie- en tegelbedrijven in Nederland. Diensten: Meta Ads en funnels, Google Ads, SEO en GEO (vindbaarheid in Google en AI-zoekmachines) en websites. Garantie: 15 showroomafspraken in 90 dagen; halen we het niet, dan werken we gratis door. Elke aanvraag wordt binnen 4 uur nagebeld. Oprichters: Thomas Ghobadi en Jelle Westerbroek. KvK 42025801.
+
+Uitgebreide versie met alle feiten, cases en veelgestelde vragen: https://groeimaten.com/llms-full.txt
 
 ## Kernpagina's
 
-- [Home](https://groeimaten.com/): positionering en overzicht diensten
-- [Diensten](https://groeimaten.com/diensten): volledige dienstenlijst
-- [Prijzen](https://groeimaten.com/prijzen): tarieven
-- [Plannen](https://groeimaten.com/plannen): pakketten/plannen
+- [Home](https://groeimaten.com/): wie we zijn en wat we doen
+- [Diensten](https://groeimaten.com/diensten): Meta Ads, Google Ads, SEO/GEO en websites
+- [Plannen](https://groeimaten.com/plannen): hoe een samenwerking eruitziet
 - [Over ons](https://groeimaten.com/over-ons): team en werkwijze
-- [Cases](https://groeimaten.com/cases): klantresultaten
+- [Thomas Ghobadi](https://groeimaten.com/over-ons/thomas-ghobadi): oprichter
+- [Jelle Westerbroek](https://groeimaten.com/over-ons/jelle-westerbroek): oprichter
+- [Cases](https://groeimaten.com/cases): klantresultaten met cijfers
+- [Reviews](https://groeimaten.com/reviews): Google-reviews van klanten
 - [Afspraak](https://groeimaten.com/afspraak): gratis strategiegesprek plannen
+- [Contact](https://groeimaten.com/contact)
 
-## Blog
+## Online marketing per branche
 
-Zie https://groeimaten.com/sitemap.xml voor de volledige, actuele lijst
-artikelen over marketing voor de keuken- en sanitairbranche.
+- [Online marketing voor badkamerbedrijven en badkamerspecialisten](https://groeimaten.com/online-marketing-badkamerbedrijven)
+- [Online marketing voor keukenzaken en keukenstudio's](https://groeimaten.com/online-marketing-keukenzaken)
+- [Online marketing voor sanitairbedrijven](https://groeimaten.com/online-marketing-sanitairbedrijven)
+- [Online marketing voor installateurs die badkamers en sanitair plaatsen](https://groeimaten.com/online-marketing-installateurs)
+- [Online marketing voor tegelbedrijven en tegelshowrooms](https://groeimaten.com/online-marketing-tegelbedrijven)
+
+## Cases
+
+- [Case: Stoop Keukens](https://groeimaten.com/cases/stoop-keukens)
+- [Case: Marquardt Küchen Amersfoort](https://groeimaten.com/cases/marquardt-kuchen-amersfoort)
+- [Case: Bakker Tegels en Badkamers](https://groeimaten.com/cases/bakker-tegels-en-badkamers)
+- [Case: Grando Keukens Hazerswoude](https://groeimaten.com/cases/grando-keukens-hazerswoude)
+- [Case: Ter Haar Tegeltechniek](https://groeimaten.com/cases/ter-haar-tegeltechniek)
+
+## Onderzoek
+
+- [Online vindbaarheid van badkamer- en keukenbedrijven in Nederland](https://groeimaten.com/onderzoek/online-vindbaarheid-badkamer-keukenbedrijven): vertoningen en klikken in Google bij zes bedrijven, met methode (3 december 2026)
+
+## Blogs
+
+- [Advertentiebureau keuken badkamer bouw: wat je echt zoekt in een partner](https://groeimaten.com/blog/advertentiebureau-keuken-badkamer)
+- [Badkamer leads genereren: de aanpak die ook kwalitatieve aanvragen oplevert](https://groeimaten.com/blog/badkamer-leads-genereren)
+- [Conversie optimalisatie keukenstudio: van bezoeker naar afspraak](https://groeimaten.com/blog/conversie-optimalisatie-keukenstudio)
+- [Digital marketing bureau voor keuken en badkamer: wat je echt nodig hebt](https://groeimaten.com/blog/digital-marketing-bureau-keuken-badkamer)
+- [Google Ads voor je badkamerbedrijf: zo wordt elk euro goed besteed](https://groeimaten.com/blog/google-ads-badkamerbedrijf)
+- [Google ranking keukenbedrijf verbeteren: de aanpak die structureel werkt](https://groeimaten.com/blog/google-ranking-keukenbedrijf)
+- [Klanten werven voor een badkamerbedrijf: zo pak je het structureel aan](https://groeimaten.com/blog/klanten-werven-badkamerbedrijf)
+- [Leadgeneratie in de keukenbranche: waarom standaard marketing hier niet werkt](https://groeimaten.com/blog/leadgeneratie-keukenbranche)
+- [Meer aanvragen voor je keukenstudio: drie plekken waar je winst pakt](https://groeimaten.com/blog/meer-aanvragen-keukenstudio)
+- [SEO voor keukenstudio's: zo word je gevonden door koopklare klanten](https://groeimaten.com/blog/seo-voor-keukenstudio)
+- [Website laten maken als keukenbedrijf: wat werkt en wat je kunt overslaan](https://groeimaten.com/blog/website-laten-maken-keukenbedrijf)
+
+## Onderwerpen
+
+- [Meta Ads voor badkamerbedrijven](https://groeimaten.com/meta-ads-badkamerbedrijven)
+- [SEO voor badkamerbedrijven](https://groeimaten.com/badkamerbedrijf-seo)
+- [Leads voor badkamerbedrijven](https://groeimaten.com/leads-badkamerbedrijf)
+- [Meer showroomafspraken voor keukenstudio's](https://groeimaten.com/meer-showroomafspraken)
+- [Google Ads voor keukenbedrijven](https://groeimaten.com/keukenbedrijf-google-ads)
+- [Website voor een keukenbedrijf](https://groeimaten.com/keuken-website-bouwen)
+- [Google Bedrijfsprofiel voor keukenstudio's](https://groeimaten.com/google-mijn-bedrijf-keukenstudio)
+- [Google-reviews voor keukenstudio's](https://groeimaten.com/google-reviews-keukenstudio)
+- [Leadgeneratie voor keukenstudio's](https://groeimaten.com/lead-generatie-keukenstudio)
+- [Klanten werven als keukenstudio](https://groeimaten.com/klanten-werven-keukenstudio)
+- [Lead nurturing keuken en sanitair](https://groeimaten.com/lead-nurturing-keuken-sanitair)
+- [E-mailmarketing voor keukenzaken](https://groeimaten.com/email-marketing-keuken)
+- [Groeistrategie keuken en sanitair](https://groeimaten.com/groeistrategie-keuken-sanitair)
+- [Social media marketing badkamer](https://groeimaten.com/social-media-marketing-badkamer)
