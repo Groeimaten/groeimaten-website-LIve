@@ -58,7 +58,7 @@ export default async function TaartPage({ params }: { params: Promise<{ slug: st
                 Een uur, geen verplichtingen. We kijken samen hoeveel extra showroomafspraken er voor {b.naam}{plaatsInNaam(b) ? "" : ` in ${b.plaats} en omgeving`} te halen zijn.
               </p>
               <ul className="booking-checklist">
-                <li>15 showroomafspraken in 90 dagen, gegarandeerd</li>
+                <li>Gratis afsprakenscan van jullie regio</li>
                 <li>Concreet advies voor jullie regio</li>
                 <li>Wij werken uitsluitend voor keuken &amp; sanitair</li>
               </ul>

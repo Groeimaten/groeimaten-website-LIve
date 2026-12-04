@@ -75,7 +75,7 @@ export default function OverOnsPage() {
                 </h1>
                 <p className="page-hero__subtitle">
                   Wij zijn geen groot corporate bureau. Wij zijn een team van specialisten met één missie: keuken- en
-                  sanitairbedrijven laten groeien. Onze belofte: 15 showroomafspraken in 90 dagen, gegarandeerd.
+                  sanitairbedrijven laten groeien. Ons doel: bevestigde showroomafspraken in je agenda, geen losse leads.
                 </p>
               </div>
             </ScrollReveal>
@@ -487,7 +487,7 @@ export default function OverOnsPage() {
               <span className="section-label section-label--blue">Kennismaken?</span>
               <h2 className="cta-title">Wij zijn benieuwd naar jouw verhaal</h2>
               <p className="cta-subtitle">
-                Plan een gratis gesprek. 15 showroomafspraken in 90 dagen, gegarandeerd. Halen we het niet, dan werken we gratis door.
+                Plan een gratis afsprakenscan. In een uur rekenen we met jouw cijfers door hoeveel showroomafspraken er in je regio te halen zijn. Het plan houd je, ook als je niet met ons verder gaat.
               </p>
               <Link href="/afspraak" className="btn btn--blue btn--xl">
                 Plan je gratis gesprek

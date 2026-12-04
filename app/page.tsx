@@ -12,22 +12,22 @@ import { GoogleScore } from "@/components/GoogleScore"
 import { OMSCHRIJVING } from "@/lib/entity"
 
 const OFFER_DESCRIPTION =
-  "15 echte showroomafspraken in 90 dagen, gegarandeerd. Halen we het niet, dan werken we gratis door. Meta Ads en Google Ads voor keuken- en badkamerbedrijven."
+  "Bevestigde showroomafspraken voor keuken- en badkamerzaken. Wij adverteren, bellen elke aanvraag na en zetten de afspraak in je agenda. Plan een gratis afsprakenscan."
 
 export const metadata: Metadata = {
-  title: "Groeimaten | 15 showroomafspraken in 90 dagen, gegarandeerd",
+  title: "Groeimaten | Meer showroomafspraken voor keuken- en badkamerzaken",
   description: OFFER_DESCRIPTION,
   alternates: {
     canonical: "https://groeimaten.com",
   },
   openGraph: {
-    title: "Groeimaten | 15 showroomafspraken in 90 dagen, gegarandeerd",
+    title: "Groeimaten | Meer showroomafspraken voor keuken- en badkamerzaken",
     description: OFFER_DESCRIPTION,
     url: "https://groeimaten.com",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Groeimaten | 15 showroomafspraken in 90 dagen, gegarandeerd",
+    title: "Groeimaten | Meer showroomafspraken voor keuken- en badkamerzaken",
     description: OFFER_DESCRIPTION,
   },
 }
@@ -142,11 +142,11 @@ export default function HomePage() {
           <div className="hero__content">
             <span className="section-label hero-anim hero-anim--1">Voor keuken- en badkamerzaken met showroom</span>
             <h1 className="hero__title hero-anim hero-anim--1">
-              15 showroom&shy;afspraken in 90 dagen.<br />
-              <em>Gegarandeerd.</em>
+              Meer showroom&shy;afspraken.<br />
+              <em>Geen losse leads.</em>
             </h1>
             <p className="hero__subtitle hero-anim hero-anim--2">
-              Meer serieuze klanten aan tafel voor je verkoopteam. Wij adverteren, bellen elke aanvraag na en zetten een bevestigde afspraak in je agenda. Halen we de 15 niet? Dan werken we gratis door.
+              Meer serieuze klanten aan tafel voor je verkoopteam. Wij adverteren, bellen elke aanvraag na en zetten een bevestigde afspraak in je agenda. Bij vier klanten leverde dat samen ruim 1.100 aanvragen en meer dan 390.000 euro omzet op.
             </p>
             <div className="hero__actions hero-anim hero-anim--3">
               <Link href="/afspraak" className="btn btn--blue btn--lg">
@@ -266,18 +266,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* GARANTIE */}
+      {/* AFSPRAKENSCAN */}
       <section className="lean-section">
         <div className="container">
           <ScrollReveal className="lean-guarantee">
             <div>
-              <span className="lean-label">Onze garantie</span>
-              <h2 className="lean-title">15 afspraken in 90 dagen, of we werken gratis door</h2>
+              <span className="lean-label">Gratis afsprakenscan</span>
+              <h2 className="lean-title">In een uur weet je hoeveel afspraken er in je regio te halen zijn</h2>
             </div>
             <ul className="lean-checks">
-              <li><Check /> Alleen afspraken die echt in je showroom plaatsvinden</li>
-              <li><Check /> Maandelijks inzicht in aanvragen, afspraken en kosten</li>
-              <li><Check /> Geen account managers: je spreekt direct met ons</li>
+              <li><Check /> Wat een showroomafspraak in jouw regio kost, doorgerekend met je eigen orderwaarde</li>
+              <li><Check /> Hoe je nu in Google en ChatGPT staat naast je concurrenten</li>
+              <li><Check /> Een concreet plan dat je houdt, ook als je niet met ons verder gaat</li>
             </ul>
           </ScrollReveal>
         </div>

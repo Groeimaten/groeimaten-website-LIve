@@ -5,7 +5,7 @@ import BookingWidget from "@/components/BookingWidget"
 
 export const metadata: Metadata = {
   title: "Afspraak inplannen",
-  description: "Plan een gratis gesprek. 15 showroomafspraken in 90 dagen, gegarandeerd. Een uur, geen verplichtingen.",
+  description: "Plan een gratis afsprakenscan. In een uur rekenen we door hoeveel showroomafspraken er in jouw regio te halen zijn. Geen verplichtingen.",
   alternates: { canonical: "/afspraak" },
 }
 
@@ -22,10 +22,10 @@ export default function AfspraakPage() {
               Plan een gratis<br /><em>kennismakings&shy;gesprek</em>
             </h1>
             <p className="booking-sub">
-              Een uur, geen verplichtingen. We bespreken of 15 showroomafspraken in 90 dagen haalbaar zijn voor jouw bedrijf, en hoe we dat aanpakken.
+              Een uur, geen verplichtingen. We rekenen met jouw cijfers door hoeveel showroomafspraken er in je regio te halen zijn, wat een afspraak kost en hoe we dat aanpakken.
             </p>
             <ul className="booking-checklist">
-              <li>Check of jouw bedrijf in aanmerking komt voor de 90-dagen garantie</li>
+              <li>Afsprakenscan van jouw regio, met je eigen orderwaarde doorgerekend</li>
               <li>Analyse van jouw huidige aanpak</li>
               <li>Concreet advies zonder verkooptruc</li>
               <li>Wij werken uitsluitend voor keuken &amp; sanitair</li>
@@ -34,7 +34,7 @@ export default function AfspraakPage() {
               <div className="booking-thomas__photo">
                 <Image
                   src="/images/thomas-portrait.webp"
-                  alt="Thomas Ghobadi — Groeimaten"
+                  alt="Thomas Ghobadi, oprichter van Groeimaten"
                   fill
                   style={{ objectFit: "cover", objectPosition: "center 20%" }}
                   sizes="200px"

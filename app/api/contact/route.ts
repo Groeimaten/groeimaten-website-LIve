@@ -65,13 +65,13 @@ export async function POST(req: NextRequest) {
       from: fromEmail,
       to: leadRecipients,
       reply_to: email,
-      subject: `Nieuwe aanvraag van ${naam} — ${bedrijf}`,
+      subject: `Nieuwe aanvraag van ${naam} (${bedrijf})`,
       html: getLeadEmailHtml(data),
     }),
     sendEmail({
       from: fromEmail,
       to: [email],
-      subject: "We hebben je bericht ontvangen — Groeimaten",
+      subject: "We hebben je bericht ontvangen | Groeimaten",
       html: getCustomerEmailHtml(data),
     }),
   ])

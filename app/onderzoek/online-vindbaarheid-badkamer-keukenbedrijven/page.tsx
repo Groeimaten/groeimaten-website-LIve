@@ -234,7 +234,7 @@ export default function OnderzoekVindbaarheidPage() {
             >
               <p style={{ color: "oklch(92% 0 0)", fontWeight: 600, marginBottom: "12px", fontSize: "1.1rem" }}>Benieuwd hoe jouw bedrijf ervoor staat?</p>
               <p style={{ marginBottom: "20px", color: "oklch(75% 0 0)" }}>
-                Plan een gratis gesprek. We kijken samen naar je vindbaarheid en vertellen eerlijk wat haalbaar is. 15 showroomafspraken in 90 dagen, gegarandeerd.
+                Plan een gratis gesprek. We kijken samen naar je vindbaarheid en vertellen eerlijk wat haalbaar is.
               </p>
               <Link href="/afspraak" className="btn btn--blue btn--lg">Plan een gratis gesprek</Link>
             </div>
