@@ -199,7 +199,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
             >
               <p style={{ color: "oklch(92% 0 0)", fontWeight: 600, marginBottom: "12px", fontSize: "1.1rem" }}>Word de volgende case</p>
               <p style={{ marginBottom: "20px", color: "oklch(75% 0 0)" }}>
-                Plan een gratis gesprek. 15 showroomafspraken in 90 dagen, gegarandeerd. Halen we het niet, dan werken we gratis door.
+                Plan een gratis afsprakenscan. In een uur rekenen we met jouw cijfers door hoeveel showroomafspraken er in je regio te halen zijn. Het plan houd je, ook als je niet met ons verder gaat.
               </p>
               <Link href="/afspraak" className="btn btn--blue btn--lg">Plan een gratis gesprek</Link>
             </div>

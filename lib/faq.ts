@@ -8,7 +8,7 @@ export const salesFaq = [
   },
   {
     question: "Ik ben al eerder verbrand door een bureau. Waarom zou dit anders zijn?",
-    answer: "Drie verschillen. We werken alleen voor keuken- en badkamerzaken. We bellen de aanvragen zelf na. En we rekenen af op wie er echt in je showroom zit, met een garantie als bodem. Wil je het van collega's horen, dan geven we je twee referenties van andere keukenzaken die je zelf kunt bellen.",
+    answer: "Drie verschillen. We werken alleen voor keuken- en badkamerzaken. We bellen de aanvragen zelf na. En we rekenen af op wie er echt in je showroom zit. Wil je het van collega's horen, dan geven we je twee referenties van andere keukenzaken die je zelf kunt bellen.",
   },
   {
     question: "Hoe voorkomen jullie rondkijkers en mensen die niet komen opdagen?",
@@ -16,7 +16,7 @@ export const salesFaq = [
   },
   {
     question: "Wat levert het op, en hoe snel?",
-    answer: "Onze garantie: 15 afspraken met mensen die echt komen opdagen, in 90 dagen. Halen we dat niet, dan werken we gratis door. Voorwaarden van toepassing. We zijn binnen 2 weken live. Wees in maand 1 realistisch: dan staan er meestal 0 tot 3 afspraken. Daarna bouwt het op.",
+    answer: "Bij vier klanten leverde het samen ruim 1.100 aanvragen en meer dan 390.000 euro omzet op. In de gratis afsprakenscan rekenen we door wat er in jouw regio haalbaar is. We zijn binnen 2 weken live. Wees in maand 1 realistisch: dan staan er meestal 0 tot 3 afspraken. Daarna bouwt het op.",
   },
   {
     question: "Zie ik wat mijn marketing oplevert?",

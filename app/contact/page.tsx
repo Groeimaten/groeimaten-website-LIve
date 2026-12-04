@@ -9,7 +9,7 @@ import { GoogleScore, GoogleReviewCount } from "@/components/GoogleScore"
 export const metadata: Metadata = {
   title: "Contact: gratis gesprek inplannen",
   description:
-    "Neem contact op met Groeimaten. 15 showroomafspraken in 90 dagen, gegarandeerd. Plan een gratis gesprek voor jouw keuken- of badkamerbedrijf.",
+    "Neem contact op met Groeimaten. Plan een gratis afsprakenscan voor jouw keuken- of badkamerbedrijf: in een uur weet je hoeveel showroomafspraken er in je regio te halen zijn.",
   alternates: {
     canonical: "https://groeimaten.com/contact",
   },
@@ -25,7 +25,7 @@ const faqItems = [
   {
     question: "Is het gesprek echt gratis?",
     answer:
-      "Ja. We kijken samen naar jouw situatie en vertellen eerlijk of 15 showroomafspraken in 90 dagen haalbaar zijn. Geen verplichtingen.",
+      "Ja. We kijken samen naar jouw situatie en rekenen eerlijk door hoeveel showroomafspraken er voor jou haalbaar zijn. Geen verplichtingen.",
   },
   {
     question: "Hoe snel kan ik starten?",
@@ -51,7 +51,7 @@ export default function ContactPage() {
                 Laten we kennismaken.
               </h1>
               <p className="lean-hero__sub">
-                15 showroomafspraken in 90 dagen, gegarandeerd. Benieuwd of dat voor jouw bedrijf haalbaar is? Plan direct een gesprek of stuur ons een bericht.
+                Benieuwd hoeveel showroomafspraken er in jouw regio te halen zijn? Plan een gratis afsprakenscan of stuur ons een bericht.
               </p>
 
               <div className="lean-contact__card">

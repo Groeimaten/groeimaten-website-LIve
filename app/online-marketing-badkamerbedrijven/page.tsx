@@ -72,7 +72,7 @@ export default function OnlineMarketingBadkamerbedrijvenPage() {
       kostenTitel="Wat kost online marketing voor een badkamerbedrijf?"
       kostenIntro={
         <p>
-          Groeimaten publiceert geen vaste tarieven: je krijgt na het gesprek een voorstel op basis van je werkgebied en doelen, met de garantie van 15 showroomafspraken in 90 dagen (halen we het niet, dan werken we gratis door). Wat wel vaststaat, is wat het advertentiebudget bij onze klanten heeft opgeleverd. Dit zijn de echte cijfers:
+          Groeimaten publiceert geen vaste tarieven: je krijgt na het gesprek een voorstel op basis van je werkgebied en doelen. Wat wel vaststaat, is wat het advertentiebudget bij onze klanten heeft opgeleverd. Dit zijn de echte cijfers:
         </p>
       }
       kostenNoot={
@@ -166,7 +166,7 @@ export default function OnlineMarketingBadkamerbedrijvenPage() {
         },
         {
           q: "Hoe snel levert online marketing voor een badkamerbedrijf afspraken op?",
-          a: "Meta Ads en Google Ads leveren binnen enkele weken aanvragen op; Groeimaten garandeert 15 showroomafspraken in 90 dagen. SEO heeft maanden nodig: bij Ter Haar Tegeltechniek groeiden de vertoningen in Google van 4.713 in juli naar 11.790 in november 2026.",
+          a: "Meta Ads en Google Ads leveren binnen enkele weken aanvragen op; Groeimaten is binnen 2 weken live. SEO heeft maanden nodig: bij Ter Haar Tegeltechniek groeiden de vertoningen in Google van 4.713 in juli naar 11.790 in november 2026.",
         },
         {
           q: "Waarom levert een hoge positie in Google soms geen klikken op?",
@@ -188,7 +188,7 @@ export default function OnlineMarketingBadkamerbedrijvenPage() {
         { href: "/cases/ter-haar-tegeltechniek", label: "Case: Ter Haar Tegeltechniek" },
       ]}
       ctaTitel="Wil je weten wat dit voor jouw badkamerbedrijf oplevert?"
-      ctaTekst="Plan een gratis gesprek van een uur. We kijken naar je werkgebied en showroom en vertellen eerlijk of 15 afspraken in 90 dagen haalbaar is."
+      ctaTekst="Plan een gratis gesprek van een uur. We kijken naar je werkgebied en showroom en rekenen door hoeveel showroomafspraken er in je regio te halen zijn."
     />
   )
 }

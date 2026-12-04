@@ -72,7 +72,7 @@ export default function OnlineMarketingSanitairbedrijvenPage() {
       kostenTitel="Wat kost online marketing voor een sanitairbedrijf?"
       kostenIntro={
         <p>
-          Groeimaten publiceert geen vaste tarieven: je krijgt na het gesprek een voorstel, met de garantie van 15 showroomafspraken in 90 dagen (halen we het niet, dan werken we gratis door). Wat advertentiebudget oplevert, zie je in deze cijfers van onze klanten:
+          Groeimaten publiceert geen vaste tarieven: je krijgt na het gesprek een voorstel. Wat advertentiebudget oplevert, zie je in deze cijfers van onze klanten:
         </p>
       }
       kostenNoot={

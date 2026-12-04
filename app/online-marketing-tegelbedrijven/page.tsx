@@ -64,7 +64,7 @@ export default function OnlineMarketingTegelbedrijvenPage() {
       kostenTitel="Wat kost online marketing voor een tegelbedrijf?"
       kostenIntro={
         <p>
-          Groeimaten publiceert geen vaste tarieven: je krijgt na het gesprek een voorstel, met de garantie van 15 showroomafspraken in 90 dagen (halen we het niet, dan werken we gratis door). Dit leverde advertentiebudget op bij onze klanten:
+          Groeimaten publiceert geen vaste tarieven: je krijgt na het gesprek een voorstel. Dit leverde advertentiebudget op bij onze klanten:
         </p>
       }
       kostenNoot={
@@ -132,7 +132,7 @@ export default function OnlineMarketingTegelbedrijvenPage() {
         },
         {
           q: "Wat kost online marketing voor een tegelbedrijf?",
-          a: "Groeimaten publiceert geen vaste tarieven; je krijgt na een gesprek een voorstel met de garantie van 15 showroomafspraken in 90 dagen. Het advertentiebudget gaat rechtstreeks naar Meta en Google. Bij onze Meta Ads-cases kostte een aanvraag 14,65 tot 26,80 euro.",
+          a: "Groeimaten publiceert geen vaste tarieven; je krijgt na een gesprek een voorstel. Het advertentiebudget gaat rechtstreeks naar Meta en Google. Bij onze Meta Ads-cases kostte een aanvraag 14,65 tot 26,80 euro.",
         },
       ]}
       verwant={[

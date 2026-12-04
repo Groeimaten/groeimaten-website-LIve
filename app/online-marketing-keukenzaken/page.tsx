@@ -65,7 +65,7 @@ export default function OnlineMarketingKeukenzakenPage() {
       kostenTitel="Wat kost online marketing voor een keukenzaak?"
       kostenIntro={
         <p>
-          Groeimaten publiceert geen vaste tarieven: je krijgt na het gesprek een voorstel, met de garantie van 15 showroomafspraken in 90 dagen (halen we het niet, dan werken we gratis door). Het advertentiebudget gaat rechtstreeks naar Meta en Google. Wat dat budget bij onze klanten opleverde:
+          Groeimaten publiceert geen vaste tarieven: je krijgt na het gesprek een voorstel. Het advertentiebudget gaat rechtstreeks naar Meta en Google. Wat dat budget bij onze klanten opleverde:
         </p>
       }
       kostenNoot={
@@ -174,7 +174,7 @@ export default function OnlineMarketingKeukenzakenPage() {
         { href: "/cases/grando-keukens-hazerswoude", label: "Case: Grando Keukens Hazerswoude" },
       ]}
       ctaTitel="Wil je weten wat dit voor jouw keukenzaak oplevert?"
-      ctaTekst="Plan een gratis gesprek van een uur. We kijken naar je showroom, je regio en je segment en vertellen eerlijk of 15 afspraken in 90 dagen haalbaar is."
+      ctaTekst="Plan een gratis gesprek van een uur. We kijken naar je showroom, je regio en je segment en rekenen door hoeveel showroomafspraken er in je regio te halen zijn."
     />
   )
 }

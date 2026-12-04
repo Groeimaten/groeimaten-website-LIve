@@ -69,7 +69,7 @@ export default function PlannenPage() {
                   <em>Wij leveren de resultaten.</em>
                 </h1>
                 <p className="page-hero__subtitle">
-                  Drie plannen, elk gebouwd voor een andere groeifase. Van puur adverteren tot complete marketing. De investering stemmen we af in een persoonlijk gesprek. Elk traject met dezelfde belofte: 15 showroomafspraken in 90 dagen, gegarandeerd.
+                  Drie plannen, elk gebouwd voor een andere groeifase. Van puur adverteren tot complete marketing. De investering stemmen we af in een persoonlijk gesprek. Elk traject met hetzelfde doel: bevestigde showroomafspraken in je agenda.
                 </p>
               </div>
             </ScrollReveal>
@@ -235,7 +235,7 @@ export default function PlannenPage() {
           <ScrollReveal>
             <span className="section-label section-label--blue">Klaar voor het gesprek?</span>
             <h2 className="cta-title">Plan een gratis kennismakingsgesprek</h2>
-            <p className="cta-subtitle">Plan een gratis gesprek. 15 showroomafspraken in 90 dagen, gegarandeerd. Halen we het niet, dan werken we gratis door.</p>
+            <p className="cta-subtitle">Plan een gratis afsprakenscan. In een uur rekenen we met jouw cijfers door hoeveel showroomafspraken er in je regio te halen zijn. Het plan houd je, ook als je niet met ons verder gaat.</p>
             <Link href="/afspraak" className="btn btn--blue btn--xl">
               Gratis gesprek inplannen
               <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">

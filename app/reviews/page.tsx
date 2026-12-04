@@ -104,7 +104,7 @@ export default async function ReviewsPage() {
       <section className="reviews-page__cta">
         <div className="container">
           <h2>Benieuwd wat wij voor jouw showroom kunnen doen?</h2>
-          <p>15 showroomafspraken in 90 dagen, gegarandeerd. Plan een gratis gesprek van een uur.</p>
+          <p>Plan een gratis afsprakenscan van een uur. Daarna weet je hoeveel showroomafspraken er in je regio te halen zijn.</p>
           <Link href="/afspraak" className="btn btn--blue btn--lg">Plan een gratis gesprek</Link>
         </div>
       </section>
