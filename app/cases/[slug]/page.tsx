@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 import AuthorBlock from "@/components/AuthorBlock"
 import { FeitenTabel, h2Style, linkStyle } from "@/components/NicheHub"
 import { CASES, getCase, groei, type CaseNiche } from "@/lib/cases"
+import { VERDIEPINGEN } from "@/lib/case-verdiepingen"
 import { ORG_ID, SITE_URL, personSchema } from "@/lib/entity"
 
 const NICHE_HUB: Record<CaseNiche, { href: string; label: string }> = {
@@ -39,6 +40,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
   if (!c) notFound()
   const url = `${SITE_URL}/cases/${c.slug}`
   const andere = CASES.filter((x) => x.slug !== c.slug)
+  const vd = VERDIEPINGEN[c.slug]
 
   const schemas = [
     {
@@ -57,12 +59,25 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       description: c.kortAntwoord,
       url,
       datePublished: "2026-12-03",
-      dateModified: "2026-12-03",
+      dateModified: vd?.gewijzigd ?? "2026-12-03",
       author: c.auteurs.map((a) => personSchema(a)),
       publisher: { "@id": ORG_ID },
       about: { "@type": "Organization", name: c.naam },
       inLanguage: "nl-NL",
     },
+    ...(vd
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: vd.faq.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
+            })),
+          },
+        ]
+      : []),
   ]
 
   const rijen: string[][] = []
@@ -144,6 +159,18 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
             </p>
             {c.vindbaarheid && <p>{c.vindbaarheid.toelichting}</p>}
 
+            {vd && (
+              <>
+                <h2 style={h2Style}>{vd.verdieping.titel}</h2>
+                <p>{vd.verdieping.intro}</p>
+                <FeitenTabel caption={vd.verdieping.caption} kolommen={vd.verdieping.kolommen} rijen={vd.verdieping.rijen} />
+                {vd.verdieping.alineas.map((a, i) => (
+                  <p key={i}>{a}</p>
+                ))}
+                <p style={{ fontSize: "0.92rem", color: "oklch(70% 0 0)" }}>{vd.verdieping.bron}</p>
+              </>
+            )}
+
             <h2 style={h2Style}>De uitdaging</h2>
             <p>{c.uitdaging}</p>
 
@@ -176,6 +203,18 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
               .
             </p>
 
+            {vd && (
+              <>
+                <h2 style={h2Style}>Veelgestelde vragen over deze case</h2>
+                {vd.faq.map((f) => (
+                  <div key={f.q} style={{ marginBottom: "20px" }}>
+                    <h3 style={{ color: "oklch(92% 0 0)", fontSize: "1.1rem", fontWeight: 600, marginBottom: "8px" }}>{f.q}</h3>
+                    <p style={{ margin: 0 }}>{f.a}</p>
+                  </div>
+                ))}
+              </>
+            )}
+
             <h2 style={h2Style}>Andere cases</h2>
             <ul style={{ paddingLeft: "20px" }}>
               {andere.map((a) => (
@@ -204,7 +243,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
               <Link href="/afspraak" className="btn btn--blue btn--lg">Plan een gratis gesprek</Link>
             </div>
 
-            <AuthorBlock authors={c.auteurs} updated={c.bijgewerkt} />
+            <AuthorBlock authors={c.auteurs} updated={vd?.bijgewerkt ?? c.bijgewerkt} />
           </article>
         </div>
       </section>
