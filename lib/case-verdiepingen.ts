@@ -17,6 +17,58 @@ export type CaseVerdieping = {
 }
 
 export const VERDIEPINGEN: Record<string, CaseVerdieping> = {
+  "stoop-keukens": {
+    verdieping: {
+      titel: "Een jaar later: waar Stoop Keukens in Google staat",
+      intro:
+        "Vergelijk dezelfde maand van twee jaren, dan valt een groot deel van de schommeling per maand weg. Daarom hebben we de Search Console-cijfers van Stoop Keukens van november 2025 naast november 2026 gelegd en de zoekopdrachten in drie soorten verdeeld: op de naam Stoop, op een keuken in Roosendaal of de regio, en de rest. Op de hele site gingen de vertoningen van 1.494 naar 6.568 en de klikken van 39 naar 69.",
+      caption: "Stoop Keukens in Google per soort zoekopdracht, november 2025 tegenover november 2026",
+      kolommen: ["Soort zoekopdracht", "Zoekopdrachten", "Vertoningen", "Klikken", "In de top 10"],
+      rijen: [
+        ["Op de naam Stoop", "3 naar 6", "95 naar 103", "21 naar 35", "3 naar 6"],
+        ["Keuken plus Roosendaal of een plaats in de regio", "22 naar 51", "840 naar 4.330", "3 naar 3", "5 naar 9"],
+        ["Overig (stijlen, opstellingen, andere plaatsen)", "31 naar 208", "376 naar 1.551", "2 naar 4", "14 naar 118"],
+        ["Alle zoekopdrachten met data", "56 naar 265", "1.311 naar 5.984", "26 naar 42", "22 naar 133"],
+      ],
+      alineas: [
+        "De grootste verschuiving zit in zoekopdrachten met Roosendaal of een plaats in de regio, zoals keukens roosendaal en keukenwinkel roosendaal. Die kregen in november 2026 samen 4.330 vertoningen, ruim vijf keer zoveel als een jaar eerder. Het aantal klikken bleef gelijk: 3. De gemiddelde positie op die zoekopdrachten, gewogen naar vertoningen, ging van 18,9 naar 30,6. Stoop wordt dus veel vaker getoond aan mensen die een keuken in de eigen regio zoeken, maar meestal op pagina 3 of 4. Daar klikt bijna niemand.",
+        "Meer vertoningen is hier geen succes op zichzelf. Het is een kaart van waar de kopers zoeken. In november 2026 had keukens roosendaal 786 vertoningen op positie 29,7, keukenwinkel roosendaal 355 op positie 23,4 en keuken kopen roosendaal 288 op positie 24,6. Het dichtst bij de top 10 staan keuken renoveren roosendaal (positie 11,5) en keukenzaak roosendaal (positie 14,1). Dat zijn zoekopdrachten met een duidelijke koopintentie, en ze vragen een eigen pagina per dienst en plaats in plaats van een algemene keukenpagina.",
+        "De klikken die er wel bij kwamen, komen vooral van mensen die de naam al kennen: 21 klikken op de naam Stoop in november 2025, 35 in november 2026, op gemiddeld positie 2,8. Een mogelijke verklaring is dat wie een advertentie van Stoop zag, daarna op naam zoekt; dat hebben we niet apart gemeten. Zoekopdrachten zonder merk of plaats staan nu 118 keer gemiddeld in de top 10, tegen 14 een jaar eerder, maar het gaat om zoekopdrachten met weinig zoekers per stuk.",
+        "Twee kanttekeningen. Google laat zoekopdrachten met heel weinig zoekers om privacyredenen weg; daarom tellen de rijen in de tabel op tot 42 klikken, terwijl de hele site er in november 2026 69 had. Daarnaast viel in november 2026 de Google-update van 19 november. De gemiddelde positie van de hele site was die maand 31,2, tegen 25,7 in november 2025.",
+        "De les voor een keukenzaak met showroom: tel de klikken op zoekopdrachten met je eigen plaatsnaam, niet het totaal aan vertoningen. Bij Stoop Keukens is dat precies het deel dat nog niet is verzilverd, en daarmee de volgende stap.",
+      ],
+      bron:
+        "Bron: Google Search Console via het Groeimaten-dashboard, volledige kalendermaanden november 2025 en november 2026, opgehaald 15 december 2026. Zoekopdrachten met data = zoekopdrachten die Search Console per maand toont. In de top 10 = gemiddelde positie in die maand 10 of beter. Regio = Roosendaal, Bergen op Zoom, Etten-Leur, Oudenbosch, Zundert, Halsteren, Rucphen, Nispen, Wouw en Steenbergen. Alleen totalen.",
+    },
+    faq: [
+      {
+        q: "Hoeveel is Stoop Keukens in een jaar gegroeid in Google?",
+        a: "In november 2026 kreeg stoopkeukens.com 6.568 vertoningen en 69 klikken in Google, tegen 1.494 vertoningen en 39 klikken in november 2025. Het aantal zoekopdrachten waarop de site met data in Search Console verscheen, ging in die periode van 56 naar 265.",
+      },
+      {
+        q: "Waarom leveren meer vertoningen niet automatisch meer klikken op?",
+        a: "Omdat de meeste nieuwe vertoningen buiten de top 10 vallen. Bij Stoop Keukens kregen zoekopdrachten met Roosendaal of een plaats in de regio in november 2026 samen 4.330 vertoningen op gemiddeld positie 30,6. Dat leverde 3 klikken op, net als een jaar eerder. Pas op pagina 1 klikt een zoeker echt door.",
+      },
+      {
+        q: "Op welke zoekopdrachten kan een keukenzaak het snelst winnen?",
+        a: "Op zoekopdrachten met de eigen plaatsnaam die al net buiten de top 10 staan. Bij Stoop Keukens waren dat in november 2026 keuken renoveren roosendaal (positie 11,5) en keukenzaak roosendaal (positie 14,1). Zulke zoekopdrachten hebben een duidelijke koopintentie en vragen meestal een eigen pagina per dienst en plaats.",
+      },
+      {
+        q: "Komen de klikken uit Google vooral van nieuwe klanten?",
+        a: "Nog niet. In november 2026 kwamen 35 van de 42 klikken met een bekende zoekopdracht van mensen die op de naam Stoop zochten. Zoekopdrachten zonder merknaam leverden 7 klikken op. Daar zit de groeiruimte: Stoop staat 127 keer in de top 10 zonder merknaam, maar vooral op zoekopdrachten met weinig zoekers.",
+      },
+      {
+        q: "Waarom vergelijken jullie november met november?",
+        a: "Omdat het aantal zoekers per maand sterk schommelt. Bij Stoop Keukens lag het aantal klikken in februari en maart 2026 op 120 en 122, in november 2026 op 69. Wie november met maart vergelijkt, ziet een daling die niets met de website te maken hoeft te hebben. Dezelfde maand van twee jaren haalt een groot deel daarvan weg.",
+      },
+      {
+        q: "Welke cijfers staan in deze verdieping?",
+        a: "Alleen totalen uit Google Search Console via het Groeimaten-dashboard, per volledige kalendermaand, opgehaald op 15 december 2026. Geen gegevens van individuele klanten of aanvragers. De Meta Ads-cijfers bovenaan deze case staan los daarvan en komen uit de stand van 27 september 2026.",
+      },
+    ],
+    bijgewerkt: "15 december 2026",
+    gewijzigd: "2026-12-15",
+  },
   "ter-haar-tegeltechniek": {
     verdieping: {
       titel: "Waar de groei in Google vandaan komt",
