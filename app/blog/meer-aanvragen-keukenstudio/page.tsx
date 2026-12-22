@@ -173,7 +173,11 @@ export default function BlogMeerAanvragenKeukenstudioPage() {
                 Waar begin je?
               </h2>
               <p style={{ lineHeight: "1.8", marginBottom: "20px" }}>
-                De meeste keukenstudio&apos;s halen de grootste winst uit plek twee: de website zelf. Een betere website werkt voor elk kanaal tegelijk, of je nu via SEO, Google Ads of social media bezoekers binnenhaalt.
+                De meeste keukenstudio&apos;s halen de grootste winst uit plek twee: de website zelf. Een betere website werkt voor elk kanaal tegelijk, of je nu via SEO, Google Ads of social media bezoekers binnenhaalt. Overweeg je om aanvragen in te kopen? Bekijk dan eerst de rekensom in{" "}
+                <Link href="/blog/leadgeneratie-keukenbranche" style={{ color: "oklch(72% 0.09 75)" }}>
+                  leads kopen of zelf werven
+                </Link>
+                .
               </p>
               <p style={{ lineHeight: "1.8", marginBottom: "20px" }}>
                 Groeimaten werkt uitsluitend voor keukenstudio&apos;s, badkamerbedrijven en bedrijven in de bouw. We kennen de sector en weten precies wat wel en niet werkt. Plan een gesprek in, dan kijken we naar jouw situatie.
