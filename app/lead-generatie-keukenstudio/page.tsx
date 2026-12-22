@@ -109,7 +109,12 @@ export default function LeadGeneratieKeukenstudioPage() {
                 <p>
                   We combineren Meta Ads voor de oriënterende klant en Google Ads voor wie actief
                   zoekt. Automatische leadopvolging zorgt dat aanvragen snel worden opgevolgd, zodat
-                  de klant niet naar een concurrent gaat terwijl jij nog reageert.
+                  de klant niet naar een concurrent gaat terwijl jij nog reageert. Twijfel je tussen
+                  zelf werven en inkopen? Lees{" "}
+                  <Link href="/blog/leadgeneratie-keukenbranche" style={{ color: "oklch(65% 0.09 75)" }}>
+                    leads kopen of zelf werven in de keukenbranche
+                  </Link>
+                  .
                 </p>
 
                 <div className="service-features">
