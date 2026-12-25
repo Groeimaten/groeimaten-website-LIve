@@ -184,7 +184,9 @@ export default function KlantenWervenKeukenstudioPage() {
                       <h3>SEO voor langdurige organische zichtbaarheid</h3>
                       <p>
                         Organische posities op termen als "keukenstudio [stad]" bouwen een kanaal op
-                        dat aanvragen oplevert zonder doorlopende advertentiekosten.
+                        dat aanvragen oplevert zonder doorlopende advertentiekosten. Lees ook waar je{" "}
+                        <Link href="/blog/meer-aanvragen-keukenstudio" style={{ color: "oklch(65% 0.09 75)" }}>meer aanvragen voor je keukenstudio</Link>{" "}
+                        kunt halen.
                       </p>
                     </div>
                   </div>
