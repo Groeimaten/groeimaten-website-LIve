@@ -30,7 +30,7 @@ const blogPosts = [
     slug: "meer-aanvragen-keukenstudio",
     titel: "Meer aanvragen voor je keukenstudio: drie plekken waar je winst pakt",
     samenvatting:
-      "Een keukenstudio die zijn conversiepercentage van 0,8 naar 1,6 procent brengt, verdubbelt zijn showroomafspraken zonder extra bezoekers. Waar zit die winst precies?",
+      "Een betere website of betere opvolging: wat levert een keukenstudio meer afspraken op? Met een telling van 12 homepages van keukenzaken en een rekentabel.",
     datum: "10 augustus 2026",
     keyphrase: "Meer aanvragen keukenstudio",
   },

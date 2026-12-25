@@ -176,7 +176,8 @@ export default function BlogConversieOptimalisatieKeukenstudioPage() {
                 Wat het oplevert als je dit aanpakt
               </h2>
               <p style={{ lineHeight: "1.8", marginBottom: "20px" }}>
-                Conversie optimalisatie heeft geen directe advertentiekosten. Je investeert één keer in het verbeteren van je website en profiteert maand na maand van het hogere rendement op het verkeer dat toch al binnenkomt.
+                Conversie optimalisatie heeft geen directe advertentiekosten. Je investeert één keer in het verbeteren van je website en profiteert maand na maand van het hogere rendement op het verkeer dat toch al binnenkomt. Of je beter met de website of met de opvolging begint, reken je uit met de tabel in{" "}
+                <Link href="/blog/meer-aanvragen-keukenstudio" style={{ color: "oklch(72% 0.09 75)" }}>meer aanvragen voor je keukenstudio</Link>.
               </p>
               <p style={{ lineHeight: "1.8", marginBottom: "20px" }}>
                 Groeimaten heeft met meerdere keukenstudio&apos;s gewerkt aan precies dit soort verbeteringen. We weten wat werkt en wat niet in jouw sector. Plan een gesprek in als je wilt weten wat er voor jou mogelijk is.
