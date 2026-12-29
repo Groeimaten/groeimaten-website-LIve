@@ -171,6 +171,18 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
               </>
             )}
 
+            {vd?.vervolg && (
+              <>
+                <h2 style={h2Style}>{vd.vervolg.titel}</h2>
+                <p>{vd.vervolg.intro}</p>
+                <FeitenTabel caption={vd.vervolg.caption} kolommen={vd.vervolg.kolommen} rijen={vd.vervolg.rijen} />
+                {vd.vervolg.alineas.map((a, i) => (
+                  <p key={i}>{a}</p>
+                ))}
+                <p style={{ fontSize: "0.92rem", color: "oklch(70% 0 0)" }}>{vd.vervolg.bron}</p>
+              </>
+            )}
+
             <h2 style={h2Style}>De uitdaging</h2>
             <p>{c.uitdaging}</p>
 

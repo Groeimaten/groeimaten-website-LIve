@@ -11,6 +11,15 @@ export type CaseVerdieping = {
     alineas: string[]
     bron: string
   }
+  vervolg?: {
+    titel: string
+    intro: string
+    caption: string
+    kolommen: string[]
+    rijen: string[][]
+    alineas: string[]
+    bron: string
+  }
   faq: { q: string; a: string }[]
   bijgewerkt: string
   gewijzigd: string
@@ -93,6 +102,31 @@ export const VERDIEPINGEN: Record<string, CaseVerdieping> = {
       bron:
         "Bron: Google Search Console via het Groeimaten-dashboard, volledige kalendermaanden juli en november 2026, opgehaald 8 december 2026. Pagina's in Google = pagina's met minstens 1 vertoning in die maand. Gemiddelde positie = gemiddelde van de dagcijfers. Alleen totalen.",
     },
+    vervolg: {
+      titel: "December 2026: meer klikken dan ooit, de regio blijft achter",
+      intro:
+        "Op 8 december lieten we zien waar de groei tot en met november vandaan kwam. Drie weken later staat december er bijna helemaal in. Om elke maand even lang te maken, hebben we de dagen 1 tot en met 27 van juli tot en met december naast elkaar gelegd. De klikken blijven stijgen. De zoekopdrachten met Purmerend of een plaats in de regio staan juist lager dan in de zomer.",
+      caption: "Ter Haar Tegeltechniek in Google per maand, steeds dag 1 tot en met 27, juli tot en met december 2026",
+      kolommen: ["Maand", "Klikken", "Vertoningen", "Gemiddelde positie"],
+      rijen: [
+        ["Juli", "44", "4.082", "16,9"],
+        ["Augustus", "61", "4.549", "18,5"],
+        ["September", "84", "4.402", "14,6"],
+        ["Oktober", "74", "4.748", "17,9"],
+        ["November", "104", "10.224", "25,4"],
+        ["December", "141", "17.882", "33,7"],
+      ],
+      alineas: [
+        "In de eerste 27 dagen van december kreeg Ter Haar 141 klikken uit Google, tegen 104 in dezelfde dagen van november en 44 in juli. Dat is ruim drie keer zoveel als in de eerste volledige meetmaand, terwijl de feestdagen in december vallen. De vertoningen stegen nog harder: van 4.082 in juli naar 17.882 in december.",
+        "De webshop blijft de motor. Van 20 tot en met 29 december kwamen 14 van de 34 klikken op paginaniveau binnen via pagina's van de webshop, evenveel als via de homepage. In november waren dat er 36 van de 119. Het gaat om specifieke producten, zoals een inbouwkraan, een thermostaatkraan voor de douche, een toiletrolhouder en een half vrijstaand bad. Van de 13 webshoppagina's met een klik in die periode stonden er 8 gemiddeld in de top 10.",
+        "De keerzijde zit in de zoekopdrachten met Purmerend of een plaats in de regio, zoals sanitair purmerend, badkamer renovatie purmerend en 3d badkamer ontwerp purmerend. In juli kregen die samen 2.840 vertoningen op gemiddeld positie 19,3, gewogen naar vertoningen, met 5 klikken. In november waren dat 6.971 vertoningen op positie 36,8, met 6 klikken. Van 20 tot en met 29 december stonden ze op positie 43,2, dus op pagina 4 of 5. Google toont Ter Haar veel vaker aan mensen die in de eigen regio zoeken, maar zo laag dat bijna niemand doorklikt.",
+        "Er is wel een uitzondering. Via de websitelink in het Google Bedrijfsprofiel verscheen de homepage van 20 tot en met 29 december op gemiddeld positie 3,6, goed voor 2 klikken. In de lokale resultaten met de kaart staat Ter Haar dus al hoog. In de gewone resultaten daaronder nog niet.",
+        "Daar ligt de volgende stap. De lokale pagina's per dienst en plaats bestaan al en worden vaak getoond: tegelzetter purmerend had van 20 tot en met 29 december 432 vertoningen op positie 35,1, sanitair winkel purmerend 375 op positie 40,5 en badkamer renovatie purmerend 303 op positie 37,2. Elk van die drie leverde 1 klik op. Die pagina's sterker maken met meer eigen inhoud, projecten uit de regio en interne links is waar de meeste koopintentie zit.",
+        "Twee kanttekeningen. De gemiddelde positie over alle zoekopdrachten zakte van 16,9 in juli naar 33,7 in december. Dat komt deels door de Google-update van 19 november en deels doordat de site nu op veel meer zoekopdrachten verschijnt, ook lager in de resultaten. Daarnaast zijn de decembercijfers voorlopig: Search Console loopt een paar dagen achter. Daarom vergelijken we steeds dag 1 tot en met 27 van elke maand.",
+      ],
+      bron:
+        "Bron: Google Search Console via het Groeimaten-dashboard, opgehaald 29 december 2026. Maandtabel: dagtotalen van de hele site, dag 1 tot en met 27 van elke maand. Pagina's en zoekopdrachten: kalendermaanden juli en november 2026 en de periode 20 tot en met 29 december 2026. Regio = zoekopdrachten met Purmerend, Waterland, Edam, Volendam, Zaandam, Beemster, Monnickendam, Wormer, Landsmeer of Ilpendam. Gemiddelde positie per maand = gemiddelde van de dagcijfers. Alleen totalen.",
+    },
     faq: [
       {
         q: "Waar komt de groei in Google bij Ter Haar Tegeltechniek vandaan?",
@@ -100,7 +134,15 @@ export const VERDIEPINGEN: Record<string, CaseVerdieping> = {
       },
       {
         q: "Hoe lang duurt het voordat een nieuwe website meer klikken uit Google oplevert?",
-        a: "Bij Ter Haar zaten er vier maanden tussen de eerste volledige meetmaand (juli 2026, 50 klikken) en de beste maand tot nu toe (november 2026, 117 klikken). In september en oktober lag het aantal klikken stabiel rond de 95. Vergelijk daarom altijd volledige maanden, geen losse weken.",
+        a: "Bij Ter Haar zaten er vier maanden tussen de eerste volledige meetmaand (juli 2026, 50 klikken) en november 2026 (117 klikken). December 2026 werd daarna de beste maand tot nu toe, met 141 klikken in de eerste 27 dagen. In september en oktober lag het aantal klikken stabiel rond de 95. Vergelijk daarom altijd even lange perioden, geen losse weken.",
+      },
+      {
+        q: "Hoe ging het in december 2026 met Ter Haar in Google?",
+        a: "In de eerste 27 dagen van december kreeg terhaarvakwerk.nl 141 klikken en 17.882 vertoningen in Google, tegen 104 klikken en 10.224 vertoningen in dezelfde dagen van november. In juli waren dat 44 klikken. Van 20 tot en met 29 december kwamen 14 van de 34 klikken op paginaniveau via de webshop.",
+      },
+      {
+        q: "Staat Ter Haar al op pagina 1 voor zoekopdrachten in Purmerend?",
+        a: "In de gewone resultaten nog niet. Zoekopdrachten met Purmerend of een plaats in de regio stonden van 20 tot en met 29 december gemiddeld op positie 43,2, tegen 19,3 in juli. Via de websitelink in het Google Bedrijfsprofiel verscheen de site in dezelfde periode wel op gemiddeld positie 3,6. De lokale pagina's per dienst en plaats sterker maken is de volgende stap.",
       },
       {
         q: "Helpt een webshop een sanitair- of tegelbedrijf om beter gevonden te worden?",
@@ -112,10 +154,10 @@ export const VERDIEPINGEN: Record<string, CaseVerdieping> = {
       },
       {
         q: "Welke cijfers staan in deze case?",
-        a: "Alleen totalen uit Google Search Console via het Groeimaten-dashboard, per volledige kalendermaand, opgehaald op 8 december 2026. Geen gegevens van individuele klanten of aanvragers.",
+        a: "Alleen totalen uit Google Search Console via het Groeimaten-dashboard, per volledige kalendermaand, opgehaald op 8 en 29 december 2026. Geen gegevens van individuele klanten of aanvragers.",
       },
     ],
-    bijgewerkt: "8 december 2026",
-    gewijzigd: "2026-12-08",
+    bijgewerkt: "29 december 2026",
+    gewijzigd: "2026-12-29",
   },
 }
